@@ -5,7 +5,7 @@ from docx.shared import Inches,Pt
 import matplotlib.pyplot as plt
 from pathlib import Path
 P=Path(__file__).parent
-x=pd.read_csv(P/'datasetwithcorrections.csv'); d=Document(P/'paperNov27.docx'); pp=d.paragraphs
+x=pd.read_csv(P/'papers.csv'); d=Document(P/'manuscript.docx'); pp=d.paragraphs
 for c,k in [('Model release','r'),('Online date','o'),('Received date','t'),('Successor release','s')]: x[k]=pd.to_datetime(x[c],format='mixed',errors='coerce')
 x['age']=(x.o-x.r).dt.days;x['year']=x.o.dt.year;x['fmt']=x['Publication type'];x['src']=x['Origin-general source'];x['model']=x['Selected model'].str.strip();x['ass']=x.Assessor.fillna('Undetermined');x['comp']=x['Evaluation complexity'].fillna('Undetermined');x['disc']=x['Refined analysis field'].fillna('Unclear / missing');x['setting']=x['Evaluation setting'].fillna('Unclear / missing').replace('Not applicable','Unclear / missing')
 a=x[(x['Analysis eligible']==1)&(x['Study cohort']=='Comparative LLM study')].copy(); n0=len(a)

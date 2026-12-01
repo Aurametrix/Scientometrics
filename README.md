@@ -10,7 +10,7 @@ This repository supports a retrospective observational study of the timing of co
 
 | File | Description |
 | --- | --- |
-| [papers.csv](papers.csv) | Curated bibliographic records, model and successor dates, publication histories, and evaluation annotations. For this revision, use the November 29 data snapshot (`datatNov29.csv` in the working files). |
+| [papers.csv](papers.csv) | Curated bibliographic records, model and successor dates, publication histories, and evaluation annotations. Use the latest data snapshot (`papers.csv` in the working files). |
 | [recompute.py](recompute.py) | Main analysis and Word manuscript generation workflow. |
 | [receipt_sensitivity.py](receipt_sensitivity.py) | Standalone robustness analysis for negative model ages at receipt; no Word template required. |
 | [receipt_sensitivity_results.csv](receipt_sensitivity_results.csv) | Primary analysis and five alternative-milestone scenarios, including decomposition, successor availability, adjusted preprint contrasts, and methodological regressions. |
@@ -23,10 +23,17 @@ The three CSV outputs are derived from the curated input, not additional input d
 
 | Source file | Review |
 | --- | --- |
-| [GabashviliMedrXiv2025.csv](GabashviliMedrXiv2025.csv) | Gabashvili, 2025 |
-| [Shool.csv](Shool.csv) | Shool et al., 2025 |
-| [Rodrigues.csv](Rodrigues.csv) | Rodrigues et al., 2026 |
-| [Yang.csv](Yang.csv) | Yang et al., 2026 |
+| [GabashviliMedrXiv2025.csv](GabashviliMedrXiv2025.csv) | [Gabashvili, 2025](https://www.medrxiv.org/content/10.1101/2025.08.11.25333149v1) |
+| [Shool.csv](Shool.csv) | [Shool et al., 2025](https://link.springer.com/article/10.1186/s12911-025-02954-4) |
+| [Rodrigues.csv](Rodrigues.csv) | [Rodrigues et al., 2026](https://www.scitepress.org/Link.aspx?doi=10.5220/0014225800004021) |
+| [Yang.csv](Yang.csv) | [Yang et al., 2026](https://www.jmir.org/2026/1/e98184) |
+
+
+### Versioned Research Artifacts from Foundational AI Models
+
+- [OpenAI Math – Preprints](https://github.com/openai/math/tree/main/preprints)
+- [Anthropic Formal Math – Lattice Papers](https://github.com/anthropics/formal-math/tree/main/lattices/papers)
+
 
 ## Temporal measures
 
@@ -78,7 +85,7 @@ The existing `recompute.py` expects `paperNov27.docx` and a working dataset name
 python recompute.py
 ```
 
-This generates `recomputed_cohort.csv`, `updated_figure.png`, and `revised_manuscript_highlighted.docx`. The standalone sensitivity script is separate from the manuscript-generation workflow. To reproduce the added sensitivity results with the repository data, first verify that `papers.csv` is the November 29 snapshot, then run:
+This generates `recomputed_cohort.csv`, `updated_figure.png`, and `revised_manuscript_highlighted.docx`. The standalone sensitivity script is separate from the manuscript-generation workflow. To reproduce the added sensitivity results with the repository data, first verify that `papers.csv` is the latest snapshot, then run:
 
 ```bash
 python receipt_sensitivity.py papers.csv
@@ -113,6 +120,6 @@ Records come from source reviews and independent searches, including Dimensions 
 
 ## Citation
 
-Gabashvili, I. S. (2026). *When Technology Outruns Science: A Scientometric Analysis of Large Language Model Evaluations*. Manuscript.
+Gabashvili, I. S. (2026). *When Technology Outruns Science: A Scientometric Analysis of Large Language Model Evaluations*. [arXiv:2611.40002](https://arxiv.org/abs/2611.40002) 29 Nov 2026 doi: 10.48550/arXiv.2611.40002
 
 Repository: [github.com/Aurametrix/Scientometrics](https://github.com/Aurametrix/Scientometrics)
