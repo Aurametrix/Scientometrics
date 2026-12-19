@@ -1,0 +1,1270 @@
+model_id,query_id,year,field_id,field_name,count,query_type,status,retrieved_at
+,BASELINE_3a47e146f443,1980,27,Medicine,222216,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,33,Social Sciences,145989,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,12,Arts and Humanities,134421,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,22,Engineering,103418,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,11,Agricultural and Biological Sciences,96210,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,unknown,unknown,69919,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,16,Chemistry,62618,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,31,Physics and Astronomy,59932,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,13,"Biochemistry, Genetics and Molecular Biology",58773,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,25,Materials Science,39342,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,23,Environmental Science,36617,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,26,Mathematics,36094,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,19,Earth and Planetary Sciences,36050,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,20,"Economics, Econometrics and Finance",30043,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,32,Psychology,26753,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,24,Immunology and Microbiology,24867,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,28,Neuroscience,23193,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,14,"Business, Management and Accounting",21284,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,17,Computer Science,20451,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,21,Energy,14887,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,36,Health Professions,13053,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,29,Nursing,9741,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,35,Dentistry,9012,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,30,"Pharmacology, Toxicology and Pharmaceutics",8420,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,15,Chemical Engineering,6929,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,18,Decision Sciences,6269,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1980,34,Veterinary,2352,baseline,successful_cached,2026-12-18T00:33:31.885650+00:00
+,BASELINE_3a47e146f443,1981,27,Medicine,231652,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,33,Social Sciences,149569,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,12,Arts and Humanities,132975,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,22,Engineering,104904,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,unknown,unknown,71318,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,11,Agricultural and Biological Sciences,64541,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,16,Chemistry,64024,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,31,Physics and Astronomy,63996,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,13,"Biochemistry, Genetics and Molecular Biology",58861,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,25,Materials Science,40764,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,19,Earth and Planetary Sciences,37032,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,26,Mathematics,35211,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,23,Environmental Science,35129,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,20,"Economics, Econometrics and Finance",29055,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,32,Psychology,27413,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,28,Neuroscience,24011,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,24,Immunology and Microbiology,23602,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,17,Computer Science,22155,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,14,"Business, Management and Accounting",20741,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,21,Energy,14332,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,36,Health Professions,13144,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,29,Nursing,9920,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,35,Dentistry,9471,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,30,"Pharmacology, Toxicology and Pharmaceutics",8420,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,15,Chemical Engineering,6845,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,18,Decision Sciences,6511,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1981,34,Veterinary,2116,baseline,successful_cached,2026-12-18T00:33:31.887642+00:00
+,BASELINE_3a47e146f443,1982,27,Medicine,241409,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,33,Social Sciences,150724,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,12,Arts and Humanities,136698,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,22,Engineering,106538,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,unknown,unknown,73753,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,11,Agricultural and Biological Sciences,66562,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,16,Chemistry,64858,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,13,"Biochemistry, Genetics and Molecular Biology",61597,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,31,Physics and Astronomy,61287,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,25,Materials Science,40395,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,19,Earth and Planetary Sciences,38553,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,26,Mathematics,36106,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,23,Environmental Science,35420,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,20,"Economics, Econometrics and Finance",29725,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,32,Psychology,28658,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,28,Neuroscience,24592,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,24,Immunology and Microbiology,24537,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,17,Computer Science,23840,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,14,"Business, Management and Accounting",22268,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,21,Energy,13754,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,36,Health Professions,13388,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,35,Dentistry,10070,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,29,Nursing,9779,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,30,"Pharmacology, Toxicology and Pharmaceutics",8687,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,15,Chemical Engineering,7128,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,18,Decision Sciences,6557,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1982,34,Veterinary,2070,baseline,successful_cached,2026-12-18T00:33:31.889813+00:00
+,BASELINE_3a47e146f443,1983,27,Medicine,247722,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,33,Social Sciences,155190,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,12,Arts and Humanities,142247,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,22,Engineering,114514,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,unknown,unknown,76608,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,11,Agricultural and Biological Sciences,69894,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,31,Physics and Astronomy,66844,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,16,Chemistry,66454,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,13,"Biochemistry, Genetics and Molecular Biology",62293,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,25,Materials Science,42814,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,19,Earth and Planetary Sciences,38621,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,26,Mathematics,37877,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,23,Environmental Science,36443,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,20,"Economics, Econometrics and Finance",32243,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,32,Psychology,29424,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,17,Computer Science,26728,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,28,Neuroscience,25197,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,24,Immunology and Microbiology,25033,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,14,"Business, Management and Accounting",22766,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,36,Health Professions,13476,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,21,Energy,12556,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,35,Dentistry,10780,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,29,Nursing,10499,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,30,"Pharmacology, Toxicology and Pharmaceutics",8817,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,15,Chemical Engineering,7160,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,18,Decision Sciences,6735,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1983,34,Veterinary,2319,baseline,successful_cached,2026-12-18T00:33:31.891859+00:00
+,BASELINE_3a47e146f443,1984,27,Medicine,256738,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,33,Social Sciences,159623,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,12,Arts and Humanities,149519,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,22,Engineering,119163,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,unknown,unknown,80009,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,11,Agricultural and Biological Sciences,73734,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,31,Physics and Astronomy,68676,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,16,Chemistry,68163,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,13,"Biochemistry, Genetics and Molecular Biology",65205,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,25,Materials Science,44292,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,19,Earth and Planetary Sciences,41805,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,26,Mathematics,39758,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,23,Environmental Science,38549,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,20,"Economics, Econometrics and Finance",33002,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,32,Psychology,30276,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,17,Computer Science,28637,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,28,Neuroscience,25837,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,24,Immunology and Microbiology,25240,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,14,"Business, Management and Accounting",24104,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,36,Health Professions,14119,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,21,Energy,12038,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,35,Dentistry,11729,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,29,Nursing,10689,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,30,"Pharmacology, Toxicology and Pharmaceutics",9225,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,18,Decision Sciences,7352,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,15,Chemical Engineering,7329,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1984,34,Veterinary,2536,baseline,successful_cached,2026-12-18T00:33:31.893734+00:00
+,BASELINE_3a47e146f443,1985,27,Medicine,267320,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,33,Social Sciences,167077,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,12,Arts and Humanities,152406,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,22,Engineering,127367,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,unknown,unknown,83450,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,11,Agricultural and Biological Sciences,75601,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,31,Physics and Astronomy,71761,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,16,Chemistry,68953,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,13,"Biochemistry, Genetics and Molecular Biology",67568,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,25,Materials Science,47500,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,19,Earth and Planetary Sciences,43584,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,26,Mathematics,40023,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,23,Environmental Science,39044,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,20,"Economics, Econometrics and Finance",35198,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,17,Computer Science,32409,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,32,Psychology,31291,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,24,Immunology and Microbiology,27529,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,28,Neuroscience,27405,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,14,"Business, Management and Accounting",25975,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,36,Health Professions,14283,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,35,Dentistry,12395,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,21,Energy,11274,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,29,Nursing,11023,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,30,"Pharmacology, Toxicology and Pharmaceutics",9447,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,18,Decision Sciences,7804,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,15,Chemical Engineering,7611,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1985,34,Veterinary,2612,baseline,successful_cached,2026-12-18T00:33:31.896188+00:00
+,BASELINE_3a47e146f443,1986,27,Medicine,281197,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,33,Social Sciences,174447,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,12,Arts and Humanities,162596,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,22,Engineering,133680,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,unknown,unknown,85991,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,11,Agricultural and Biological Sciences,81401,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,31,Physics and Astronomy,75384,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,13,"Biochemistry, Genetics and Molecular Biology",72384,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,16,Chemistry,70253,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,25,Materials Science,49061,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,19,Earth and Planetary Sciences,44624,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,23,Environmental Science,41273,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,26,Mathematics,40023,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,17,Computer Science,37463,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,20,"Economics, Econometrics and Finance",37231,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,32,Psychology,33284,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,28,Neuroscience,28645,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,24,Immunology and Microbiology,28083,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,14,"Business, Management and Accounting",27387,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,36,Health Professions,14597,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,35,Dentistry,12809,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,29,Nursing,12160,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,21,Energy,11098,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,30,"Pharmacology, Toxicology and Pharmaceutics",9854,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,18,Decision Sciences,8395,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,15,Chemical Engineering,8248,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1986,34,Veterinary,2776,baseline,successful_cached,2026-12-18T00:33:31.897779+00:00
+,BASELINE_3a47e146f443,1987,27,Medicine,303331,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,33,Social Sciences,184039,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,12,Arts and Humanities,169686,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,22,Engineering,141657,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,unknown,unknown,89408,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,31,Physics and Astronomy,83052,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,11,Agricultural and Biological Sciences,82729,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,13,"Biochemistry, Genetics and Molecular Biology",76365,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,16,Chemistry,72965,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,25,Materials Science,51448,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,19,Earth and Planetary Sciences,45751,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,23,Environmental Science,42955,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,26,Mathematics,42636,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,17,Computer Science,41917,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,20,"Economics, Econometrics and Finance",40207,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,32,Psychology,33520,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,28,Neuroscience,29430,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,14,"Business, Management and Accounting",29419,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,24,Immunology and Microbiology,29297,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,36,Health Professions,15525,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,35,Dentistry,13258,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,29,Nursing,12890,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,21,Energy,10534,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,30,"Pharmacology, Toxicology and Pharmaceutics",9895,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,18,Decision Sciences,8666,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,15,Chemical Engineering,8374,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1987,34,Veterinary,2744,baseline,successful_cached,2026-12-18T00:33:31.900544+00:00
+,BASELINE_3a47e146f443,1988,27,Medicine,316661,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,33,Social Sciences,192825,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,12,Arts and Humanities,177045,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,22,Engineering,146695,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,unknown,unknown,97821,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,11,Agricultural and Biological Sciences,87723,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,31,Physics and Astronomy,86496,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,13,"Biochemistry, Genetics and Molecular Biology",78857,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,16,Chemistry,73288,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,25,Materials Science,52704,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,19,Earth and Planetary Sciences,47503,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,17,Computer Science,46788,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,23,Environmental Science,45027,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,26,Mathematics,44204,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,20,"Economics, Econometrics and Finance",41311,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,32,Psychology,35638,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,14,"Business, Management and Accounting",31328,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,28,Neuroscience,31131,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,24,Immunology and Microbiology,31096,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,36,Health Professions,17024,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,29,Nursing,14244,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,35,Dentistry,13736,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,21,Energy,11106,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,30,"Pharmacology, Toxicology and Pharmaceutics",11067,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,18,Decision Sciences,9238,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,15,Chemical Engineering,9099,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1988,34,Veterinary,2778,baseline,successful_cached,2026-12-18T00:33:31.902961+00:00
+,BASELINE_3a47e146f443,1989,27,Medicine,334703,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,33,Social Sciences,208933,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,12,Arts and Humanities,189866,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,22,Engineering,161263,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,unknown,unknown,94971,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,11,Agricultural and Biological Sciences,92732,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,31,Physics and Astronomy,90846,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,13,"Biochemistry, Genetics and Molecular Biology",82704,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,16,Chemistry,75591,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,25,Materials Science,57001,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,17,Computer Science,51083,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,19,Earth and Planetary Sciences,49069,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,23,Environmental Science,47601,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,26,Mathematics,45621,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,20,"Economics, Econometrics and Finance",44697,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,32,Psychology,36954,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,14,"Business, Management and Accounting",34872,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,24,Immunology and Microbiology,32544,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,28,Neuroscience,32316,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,36,Health Professions,17507,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,29,Nursing,14836,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,35,Dentistry,14316,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,30,"Pharmacology, Toxicology and Pharmaceutics",11092,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,21,Energy,10866,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,18,Decision Sciences,10096,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,15,Chemical Engineering,9234,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1989,34,Veterinary,3289,baseline,successful_cached,2026-12-18T00:33:31.904749+00:00
+,BASELINE_3a47e146f443,1990,27,Medicine,352518,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,33,Social Sciences,224142,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,12,Arts and Humanities,198851,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,22,Engineering,174384,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,11,Agricultural and Biological Sciences,131404,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,unknown,unknown,110917,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,31,Physics and Astronomy,96713,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,13,"Biochemistry, Genetics and Molecular Biology",92981,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,16,Chemistry,78035,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,25,Materials Science,58697,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,17,Computer Science,56834,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,23,Environmental Science,55258,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,19,Earth and Planetary Sciences,51908,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,20,"Economics, Econometrics and Finance",48265,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,26,Mathematics,46429,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,32,Psychology,39598,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,14,"Business, Management and Accounting",38001,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,28,Neuroscience,35526,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,24,Immunology and Microbiology,34593,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,36,Health Professions,18377,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,29,Nursing,15046,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,35,Dentistry,14313,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,30,"Pharmacology, Toxicology and Pharmaceutics",12467,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,21,Energy,11504,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,18,Decision Sciences,10107,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,15,Chemical Engineering,9932,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1990,34,Veterinary,3921,baseline,successful_cached,2026-12-18T00:33:31.907205+00:00
+,BASELINE_3a47e146f443,1991,27,Medicine,352384,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,33,Social Sciences,233097,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,12,Arts and Humanities,204074,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,22,Engineering,183556,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,unknown,unknown,100704,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,11,Agricultural and Biological Sciences,98502,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,31,Physics and Astronomy,97940,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,13,"Biochemistry, Genetics and Molecular Biology",90687,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,16,Chemistry,80039,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,25,Materials Science,65449,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,17,Computer Science,62107,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,23,Environmental Science,54847,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,19,Earth and Planetary Sciences,52641,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,20,"Economics, Econometrics and Finance",48688,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,26,Mathematics,47476,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,14,"Business, Management and Accounting",40046,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,32,Psychology,39846,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,28,Neuroscience,34731,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,24,Immunology and Microbiology,33496,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,36,Health Professions,18757,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,29,Nursing,14439,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,35,Dentistry,13281,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,21,Energy,12264,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,30,"Pharmacology, Toxicology and Pharmaceutics",12037,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,18,Decision Sciences,10839,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,15,Chemical Engineering,10247,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1991,34,Veterinary,3387,baseline,successful_cached,2026-12-18T00:33:31.908807+00:00
+,BASELINE_3a47e146f443,1992,27,Medicine,360499,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,33,Social Sciences,248147,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,12,Arts and Humanities,218888,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,22,Engineering,189796,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,unknown,unknown,111315,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,11,Agricultural and Biological Sciences,104667,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,31,Physics and Astronomy,101467,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,13,"Biochemistry, Genetics and Molecular Biology",93963,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,16,Chemistry,79742,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,17,Computer Science,67325,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,25,Materials Science,65533,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,23,Environmental Science,59818,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,19,Earth and Planetary Sciences,54238,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,20,"Economics, Econometrics and Finance",51535,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,26,Mathematics,49078,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,14,"Business, Management and Accounting",43245,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,32,Psychology,41773,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,28,Neuroscience,37184,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,24,Immunology and Microbiology,33171,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,36,Health Professions,18675,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,29,Nursing,14433,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,21,Energy,12717,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,35,Dentistry,12434,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,18,Decision Sciences,11643,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,30,"Pharmacology, Toxicology and Pharmaceutics",11284,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,15,Chemical Engineering,11127,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1992,34,Veterinary,3506,baseline,successful_cached,2026-12-18T00:33:31.911596+00:00
+,BASELINE_3a47e146f443,1993,27,Medicine,373683,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,33,Social Sciences,263357,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,12,Arts and Humanities,228632,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,22,Engineering,202437,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,11,Agricultural and Biological Sciences,110089,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,31,Physics and Astronomy,108985,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,unknown,unknown,106784,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,13,"Biochemistry, Genetics and Molecular Biology",97538,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,16,Chemistry,82082,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,17,Computer Science,72750,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,25,Materials Science,71182,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,23,Environmental Science,64134,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,19,Earth and Planetary Sciences,56010,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,20,"Economics, Econometrics and Finance",54853,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,26,Mathematics,48711,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,14,"Business, Management and Accounting",46895,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,32,Psychology,42938,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,28,Neuroscience,35963,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,24,Immunology and Microbiology,34093,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,36,Health Professions,20124,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,29,Nursing,15392,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,21,Energy,13129,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,35,Dentistry,12080,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,18,Decision Sciences,12012,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,30,"Pharmacology, Toxicology and Pharmaceutics",11398,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,15,Chemical Engineering,10907,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1993,34,Veterinary,3779,baseline,successful_cached,2026-12-18T00:33:31.913477+00:00
+,BASELINE_3a47e146f443,1994,27,Medicine,387858,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,33,Social Sciences,289832,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,12,Arts and Humanities,242102,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,22,Engineering,207351,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,11,Agricultural and Biological Sciences,115948,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,31,Physics and Astronomy,113774,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,unknown,unknown,109898,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,13,"Biochemistry, Genetics and Molecular Biology",104256,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,16,Chemistry,83665,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,17,Computer Science,77417,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,25,Materials Science,72117,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,23,Environmental Science,68565,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,20,"Economics, Econometrics and Finance",60550,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,19,Earth and Planetary Sciences,56858,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,14,"Business, Management and Accounting",54049,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,26,Mathematics,50779,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,32,Psychology,45912,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,28,Neuroscience,38276,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,24,Immunology and Microbiology,34442,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,36,Health Professions,21645,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,29,Nursing,15963,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,21,Energy,13355,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,18,Decision Sciences,12864,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,35,Dentistry,12572,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,15,Chemical Engineering,11643,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,30,"Pharmacology, Toxicology and Pharmaceutics",11552,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1994,34,Veterinary,4003,baseline,successful_cached,2026-12-18T00:33:31.916289+00:00
+,BASELINE_3a47e146f443,1995,27,Medicine,417897,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,33,Social Sciences,315941,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,12,Arts and Humanities,256027,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,22,Engineering,219167,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,unknown,unknown,121440,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,11,Agricultural and Biological Sciences,120852,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,31,Physics and Astronomy,114570,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,13,"Biochemistry, Genetics and Molecular Biology",110386,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,16,Chemistry,86052,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,17,Computer Science,80708,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,23,Environmental Science,76768,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,25,Materials Science,76033,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,20,"Economics, Econometrics and Finance",64388,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,14,"Business, Management and Accounting",60905,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,19,Earth and Planetary Sciences,58972,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,26,Mathematics,53415,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,32,Psychology,47732,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,28,Neuroscience,39158,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,24,Immunology and Microbiology,36041,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,36,Health Professions,23748,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,21,Energy,16133,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,29,Nursing,15991,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,35,Dentistry,13774,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,18,Decision Sciences,13591,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,15,Chemical Engineering,12595,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,30,"Pharmacology, Toxicology and Pharmaceutics",11993,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1995,34,Veterinary,4011,baseline,successful_cached,2026-12-18T00:33:31.918305+00:00
+,BASELINE_3a47e146f443,1996,27,Medicine,430997,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,33,Social Sciences,348487,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,12,Arts and Humanities,272272,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,22,Engineering,236470,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,unknown,unknown,136087,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,11,Agricultural and Biological Sciences,129664,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,31,Physics and Astronomy,122953,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,13,"Biochemistry, Genetics and Molecular Biology",117756,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,16,Chemistry,91535,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,17,Computer Science,88724,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,23,Environmental Science,81230,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,25,Materials Science,80712,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,20,"Economics, Econometrics and Finance",69764,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,14,"Business, Management and Accounting",68256,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,19,Earth and Planetary Sciences,62268,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,26,Mathematics,55636,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,32,Psychology,52899,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,28,Neuroscience,42474,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,24,Immunology and Microbiology,36392,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,36,Health Professions,24749,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,29,Nursing,17021,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,21,Energy,16663,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,18,Decision Sciences,14768,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,35,Dentistry,14435,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,15,Chemical Engineering,13309,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,30,"Pharmacology, Toxicology and Pharmaceutics",12425,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1996,34,Veterinary,4045,baseline,successful_cached,2026-12-18T00:33:31.919849+00:00
+,BASELINE_3a47e146f443,1997,27,Medicine,457214,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,33,Social Sciences,379597,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,12,Arts and Humanities,288732,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,22,Engineering,244132,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,11,Agricultural and Biological Sciences,132402,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,31,Physics and Astronomy,127109,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,13,"Biochemistry, Genetics and Molecular Biology",120194,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,unknown,unknown,116938,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,17,Computer Science,94078,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,16,Chemistry,91612,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,25,Materials Science,83775,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,23,Environmental Science,83242,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,14,"Business, Management and Accounting",76793,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,20,"Economics, Econometrics and Finance",75090,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,19,Earth and Planetary Sciences,63791,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,26,Mathematics,57071,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,32,Psychology,54552,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,28,Neuroscience,44017,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,24,Immunology and Microbiology,38744,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,36,Health Professions,27163,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,29,Nursing,18637,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,21,Energy,16724,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,18,Decision Sciences,16131,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,35,Dentistry,15148,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,15,Chemical Engineering,13431,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,30,"Pharmacology, Toxicology and Pharmaceutics",12357,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1997,34,Veterinary,4350,baseline,successful_cached,2026-12-18T00:33:31.921691+00:00
+,BASELINE_3a47e146f443,1998,27,Medicine,478584,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,33,Social Sciences,403406,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,12,Arts and Humanities,303505,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,22,Engineering,258063,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,11,Agricultural and Biological Sciences,147144,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,31,Physics and Astronomy,131727,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,13,"Biochemistry, Genetics and Molecular Biology",125090,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,unknown,unknown,115347,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,17,Computer Science,100913,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,16,Chemistry,93566,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,23,Environmental Science,90366,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,25,Materials Science,87870,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,14,"Business, Management and Accounting",82649,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,20,"Economics, Econometrics and Finance",82417,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,19,Earth and Planetary Sciences,64717,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,32,Psychology,57775,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,26,Mathematics,57641,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,28,Neuroscience,44954,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,24,Immunology and Microbiology,38574,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,36,Health Professions,27921,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,29,Nursing,18761,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,18,Decision Sciences,16910,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,21,Energy,16676,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,35,Dentistry,15377,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,15,Chemical Engineering,13711,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,30,"Pharmacology, Toxicology and Pharmaceutics",12959,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1998,34,Veterinary,4559,baseline,successful_cached,2026-12-18T00:33:31.923415+00:00
+,BASELINE_3a47e146f443,1999,27,Medicine,488006,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,33,Social Sciences,440216,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,12,Arts and Humanities,329542,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,22,Engineering,277352,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,11,Agricultural and Biological Sciences,145050,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,31,Physics and Astronomy,133342,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,13,"Biochemistry, Genetics and Molecular Biology",128155,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,unknown,unknown,120470,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,17,Computer Science,110740,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,16,Chemistry,101473,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,23,Environmental Science,95081,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,25,Materials Science,91586,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,14,"Business, Management and Accounting",91488,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,20,"Economics, Econometrics and Finance",87878,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,19,Earth and Planetary Sciences,67354,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,32,Psychology,61213,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,26,Mathematics,59880,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,28,Neuroscience,44122,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,24,Immunology and Microbiology,37485,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,36,Health Professions,29554,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,29,Nursing,19429,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,18,Decision Sciences,18608,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,21,Energy,16782,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,35,Dentistry,15832,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,15,Chemical Engineering,14315,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,30,"Pharmacology, Toxicology and Pharmaceutics",13006,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,1999,34,Veterinary,4569,baseline,successful_cached,2026-12-18T00:33:31.925205+00:00
+,BASELINE_3a47e146f443,2000,27,Medicine,541826,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,33,Social Sciences,517691,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,12,Arts and Humanities,380229,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,22,Engineering,317302,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,11,Agricultural and Biological Sciences,189492,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,31,Physics and Astronomy,141625,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,13,"Biochemistry, Genetics and Molecular Biology",140524,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,unknown,unknown,135034,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,17,Computer Science,121190,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,23,Environmental Science,111032,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,16,Chemistry,109849,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,14,"Business, Management and Accounting",108466,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,25,Materials Science,100837,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,20,"Economics, Econometrics and Finance",98818,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,19,Earth and Planetary Sciences,72758,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,32,Psychology,71516,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,26,Mathematics,65657,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,28,Neuroscience,48808,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,24,Immunology and Microbiology,41504,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,36,Health Professions,32913,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,18,Decision Sciences,21308,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,29,Nursing,21269,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,21,Energy,20035,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,35,Dentistry,17399,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,15,Chemical Engineering,16716,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,30,"Pharmacology, Toxicology and Pharmaceutics",14352,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2000,34,Veterinary,5137,baseline,successful_cached,2026-12-18T00:33:31.927717+00:00
+,BASELINE_3a47e146f443,2001,27,Medicine,569644,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,33,Social Sciences,550352,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,12,Arts and Humanities,413142,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,22,Engineering,337410,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,11,Agricultural and Biological Sciences,173327,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,31,Physics and Astronomy,148583,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,13,"Biochemistry, Genetics and Molecular Biology",146539,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,unknown,unknown,135289,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,17,Computer Science,132188,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,16,Chemistry,121515,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,14,"Business, Management and Accounting",120038,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,23,Environmental Science,115432,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,25,Materials Science,108182,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,20,"Economics, Econometrics and Finance",104112,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,19,Earth and Planetary Sciences,84037,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,32,Psychology,74403,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,26,Mathematics,67423,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,28,Neuroscience,48901,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,24,Immunology and Microbiology,41154,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,36,Health Professions,35962,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,18,Decision Sciences,24144,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,29,Nursing,23340,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,21,Energy,20959,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,35,Dentistry,18131,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,15,Chemical Engineering,17320,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,30,"Pharmacology, Toxicology and Pharmaceutics",14672,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2001,34,Veterinary,5208,baseline,successful_cached,2026-12-18T00:33:31.929719+00:00
+,BASELINE_3a47e146f443,2002,27,Medicine,613796,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,33,Social Sciences,611308,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,22,Engineering,497420,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,12,Arts and Humanities,432734,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,17,Computer Science,262737,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,11,Agricultural and Biological Sciences,186222,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,31,Physics and Astronomy,170444,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,13,"Biochemistry, Genetics and Molecular Biology",160413,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,unknown,unknown,149302,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,14,"Business, Management and Accounting",139716,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,23,Environmental Science,130247,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,16,Chemistry,127394,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,25,Materials Science,120976,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,20,"Economics, Econometrics and Finance",115318,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,19,Earth and Planetary Sciences,94553,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,32,Psychology,82310,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,26,Mathematics,73419,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,28,Neuroscience,53517,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,24,Immunology and Microbiology,43906,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,36,Health Professions,40126,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,18,Decision Sciences,30399,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,29,Nursing,25012,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,21,Energy,24627,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,35,Dentistry,20636,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,15,Chemical Engineering,17620,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,30,"Pharmacology, Toxicology and Pharmaceutics",16400,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2002,34,Veterinary,5649,baseline,successful_cached,2026-12-18T00:33:31.931146+00:00
+,BASELINE_3a47e146f443,2003,27,Medicine,685253,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,33,Social Sciences,661448,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,12,Arts and Humanities,475372,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,22,Engineering,471128,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,17,Computer Science,226052,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,11,Agricultural and Biological Sciences,198745,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,13,"Biochemistry, Genetics and Molecular Biology",173840,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,31,Physics and Astronomy,173597,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,unknown,unknown,162053,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,14,"Business, Management and Accounting",152996,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,23,Environmental Science,142549,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,16,Chemistry,138189,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,25,Materials Science,127816,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,20,"Economics, Econometrics and Finance",124885,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,19,Earth and Planetary Sciences,102113,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,32,Psychology,90962,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,26,Mathematics,76139,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,28,Neuroscience,57015,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,24,Immunology and Microbiology,47988,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,36,Health Professions,42854,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,18,Decision Sciences,31857,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,21,Energy,28083,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,29,Nursing,27186,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,35,Dentistry,22437,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,15,Chemical Engineering,19469,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,30,"Pharmacology, Toxicology and Pharmaceutics",17338,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2003,34,Veterinary,6237,baseline,successful_cached,2026-12-18T00:33:31.933830+00:00
+,BASELINE_3a47e146f443,2004,27,Medicine,758637,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,33,Social Sciences,721608,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,12,Arts and Humanities,522521,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,22,Engineering,480957,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,17,Computer Science,228317,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,11,Agricultural and Biological Sciences,218766,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,unknown,unknown,188958,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,13,"Biochemistry, Genetics and Molecular Biology",187134,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,31,Physics and Astronomy,174052,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,14,"Business, Management and Accounting",169282,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,23,Environmental Science,150504,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,16,Chemistry,147354,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,25,Materials Science,135342,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,20,"Economics, Econometrics and Finance",132460,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,19,Earth and Planetary Sciences,100841,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,32,Psychology,100734,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,26,Mathematics,77356,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,28,Neuroscience,60860,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,24,Immunology and Microbiology,51052,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,36,Health Professions,47216,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,18,Decision Sciences,34295,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,21,Energy,29990,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,29,Nursing,29357,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,35,Dentistry,23661,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,15,Chemical Engineering,20690,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,30,"Pharmacology, Toxicology and Pharmaceutics",18602,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2004,34,Veterinary,7135,baseline,successful_cached,2026-12-18T00:33:31.935576+00:00
+,BASELINE_3a47e146f443,2005,27,Medicine,823530,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,33,Social Sciences,787555,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,22,Engineering,549781,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,12,Arts and Humanities,513289,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,17,Computer Science,270855,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,11,Agricultural and Biological Sciences,229745,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,13,"Biochemistry, Genetics and Molecular Biology",194086,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,31,Physics and Astronomy,190512,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,14,"Business, Management and Accounting",188969,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,unknown,unknown,187795,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,16,Chemistry,167763,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,23,Environmental Science,165970,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,25,Materials Science,159164,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,20,"Economics, Econometrics and Finance",143948,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,19,Earth and Planetary Sciences,110096,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,32,Psychology,107620,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,26,Mathematics,83082,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,28,Neuroscience,63546,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,24,Immunology and Microbiology,53521,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,36,Health Professions,52290,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,18,Decision Sciences,39125,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,21,Energy,33705,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,29,Nursing,30484,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,35,Dentistry,26328,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,15,Chemical Engineering,22658,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,30,"Pharmacology, Toxicology and Pharmaceutics",20705,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2005,34,Veterinary,7451,baseline,successful_cached,2026-12-18T00:33:31.938896+00:00
+,BASELINE_3a47e146f443,2006,27,Medicine,907495,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,33,Social Sciences,859085,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,22,Engineering,598821,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,12,Arts and Humanities,558398,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,17,Computer Science,294312,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,11,Agricultural and Biological Sciences,249905,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,13,"Biochemistry, Genetics and Molecular Biology",212961,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,14,"Business, Management and Accounting",207837,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,31,Physics and Astronomy,198732,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,unknown,unknown,187480,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,16,Chemistry,181432,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,23,Environmental Science,179950,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,25,Materials Science,168732,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,20,"Economics, Econometrics and Finance",155121,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,32,Psychology,123676,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,19,Earth and Planetary Sciences,115101,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,26,Mathematics,88965,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,28,Neuroscience,71036,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,24,Immunology and Microbiology,59273,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,36,Health Professions,57107,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,18,Decision Sciences,43813,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,21,Energy,38618,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,29,Nursing,33981,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,35,Dentistry,28547,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,15,Chemical Engineering,24193,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,30,"Pharmacology, Toxicology and Pharmaceutics",23775,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2006,34,Veterinary,8258,baseline,successful_cached,2026-12-18T00:33:31.940441+00:00
+,BASELINE_3a47e146f443,2007,27,Medicine,953799,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,33,Social Sciences,946387,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,12,Arts and Humanities,721006,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,22,Engineering,613221,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,17,Computer Science,304751,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,11,Agricultural and Biological Sciences,270892,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,14,"Business, Management and Accounting",228420,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,13,"Biochemistry, Genetics and Molecular Biology",218435,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,31,Physics and Astronomy,199057,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,23,Environmental Science,190817,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,unknown,unknown,189190,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,25,Materials Science,179238,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,16,Chemistry,178894,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,20,"Economics, Econometrics and Finance",166831,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,32,Psychology,135251,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,19,Earth and Planetary Sciences,119517,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,26,Mathematics,94587,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,28,Neuroscience,72495,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,24,Immunology and Microbiology,61634,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,36,Health Professions,60535,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,18,Decision Sciences,49509,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,21,Energy,42370,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,29,Nursing,35562,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,35,Dentistry,31664,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,15,Chemical Engineering,24757,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,30,"Pharmacology, Toxicology and Pharmaceutics",24752,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2007,34,Veterinary,8697,baseline,successful_cached,2026-12-18T00:33:31.942614+00:00
+,BASELINE_3a47e146f443,2008,27,Medicine,1036385,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,33,Social Sciences,1020311,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,22,Engineering,656464,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,12,Arts and Humanities,643481,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,17,Computer Science,319601,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,11,Agricultural and Biological Sciences,294028,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,14,"Business, Management and Accounting",248175,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,unknown,unknown,242692,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,13,"Biochemistry, Genetics and Molecular Biology",234085,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,23,Environmental Science,210685,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,31,Physics and Astronomy,203929,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,25,Materials Science,186778,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,20,"Economics, Econometrics and Finance",185593,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,16,Chemistry,177959,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,32,Psychology,147122,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,19,Earth and Planetary Sciences,125227,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,26,Mathematics,98563,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,28,Neuroscience,76971,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,24,Immunology and Microbiology,67399,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,36,Health Professions,65868,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,18,Decision Sciences,54008,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,21,Energy,49543,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,29,Nursing,38699,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,35,Dentistry,33363,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,15,Chemical Engineering,30496,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,30,"Pharmacology, Toxicology and Pharmaceutics",26103,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2008,34,Veterinary,9921,baseline,successful_cached,2026-12-18T00:33:31.946312+00:00
+,BASELINE_3a47e146f443,2009,33,Social Sciences,1130523,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,27,Medicine,1090651,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,12,Arts and Humanities,712251,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,22,Engineering,696894,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,17,Computer Science,342767,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,11,Agricultural and Biological Sciences,326543,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,14,"Business, Management and Accounting",271905,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,13,"Biochemistry, Genetics and Molecular Biology",250753,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,23,Environmental Science,227622,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,unknown,unknown,223412,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,31,Physics and Astronomy,218300,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,20,"Economics, Econometrics and Finance",204637,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,25,Materials Science,188900,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,16,Chemistry,177361,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,32,Psychology,161500,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,19,Earth and Planetary Sciences,143847,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,26,Mathematics,102226,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,28,Neuroscience,83651,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,24,Immunology and Microbiology,74703,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,36,Health Professions,70223,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,18,Decision Sciences,59509,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,21,Energy,55905,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,29,Nursing,42238,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,35,Dentistry,36333,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,15,Chemical Engineering,29926,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,30,"Pharmacology, Toxicology and Pharmaceutics",28480,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2009,34,Veterinary,11146,baseline,successful_cached,2026-12-18T00:33:31.949560+00:00
+,BASELINE_3a47e146f443,2010,33,Social Sciences,1268680,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,27,Medicine,1156127,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,12,Arts and Humanities,798477,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,22,Engineering,744415,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,17,Computer Science,362514,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,11,Agricultural and Biological Sciences,348004,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,14,"Business, Management and Accounting",296858,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,13,"Biochemistry, Genetics and Molecular Biology",259861,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,23,Environmental Science,247271,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,unknown,unknown,240809,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,20,"Economics, Econometrics and Finance",216296,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,31,Physics and Astronomy,212100,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,25,Materials Science,200356,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,16,Chemistry,194882,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,32,Psychology,178074,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,19,Earth and Planetary Sciences,142556,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,26,Mathematics,104384,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,28,Neuroscience,88429,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,36,Health Professions,76224,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,24,Immunology and Microbiology,75913,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,21,Energy,65218,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,18,Decision Sciences,64406,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,29,Nursing,43515,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,35,Dentistry,39625,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,30,"Pharmacology, Toxicology and Pharmaceutics",31454,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,15,Chemical Engineering,29472,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2010,34,Veterinary,11836,baseline,successful_cached,2026-12-18T00:33:31.951571+00:00
+,BASELINE_3a47e146f443,2011,33,Social Sciences,1324578,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,27,Medicine,1215138,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,12,Arts and Humanities,981213,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,22,Engineering,795316,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,17,Computer Science,372319,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,11,Agricultural and Biological Sciences,358227,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,14,"Business, Management and Accounting",322689,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,13,"Biochemistry, Genetics and Molecular Biology",267286,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,23,Environmental Science,259955,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,unknown,unknown,238351,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,20,"Economics, Econometrics and Finance",230523,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,31,Physics and Astronomy,222312,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,25,Materials Science,217044,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,16,Chemistry,212435,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,32,Psychology,190501,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,19,Earth and Planetary Sciences,141455,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,26,Mathematics,111916,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,28,Neuroscience,91312,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,36,Health Professions,81375,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,24,Immunology and Microbiology,77409,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,21,Energy,75348,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,18,Decision Sciences,69139,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,29,Nursing,46361,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,35,Dentistry,43334,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,30,"Pharmacology, Toxicology and Pharmaceutics",32940,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,15,Chemical Engineering,32597,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2011,34,Veterinary,11052,baseline,successful_cached,2026-12-18T00:33:31.953409+00:00
+,BASELINE_3a47e146f443,2012,33,Social Sciences,1427661,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,27,Medicine,1284644,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,12,Arts and Humanities,860468,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,22,Engineering,810990,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,11,Agricultural and Biological Sciences,402147,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,17,Computer Science,385252,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,14,"Business, Management and Accounting",351489,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,23,Environmental Science,285639,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,13,"Biochemistry, Genetics and Molecular Biology",278539,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,unknown,unknown,269039,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,20,"Economics, Econometrics and Finance",245515,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,31,Physics and Astronomy,225634,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,25,Materials Science,225259,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,32,Psychology,208369,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,16,Chemistry,199754,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,19,Earth and Planetary Sciences,153791,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,26,Mathematics,112541,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,28,Neuroscience,93565,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,36,Health Professions,87051,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,24,Immunology and Microbiology,82568,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,21,Energy,81420,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,18,Decision Sciences,71263,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,29,Nursing,49523,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,35,Dentistry,45869,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,30,"Pharmacology, Toxicology and Pharmaceutics",38287,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,15,Chemical Engineering,35187,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2012,34,Veterinary,11837,baseline,successful_cached,2026-12-18T00:33:31.955191+00:00
+,BASELINE_3a47e146f443,2013,33,Social Sciences,1541552,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,27,Medicine,1336244,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,12,Arts and Humanities,906614,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,22,Engineering,841639,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,17,Computer Science,392547,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,11,Agricultural and Biological Sciences,384578,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,14,"Business, Management and Accounting",365186,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,23,Environmental Science,296771,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,13,"Biochemistry, Genetics and Molecular Biology",289831,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,unknown,unknown,282744,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,20,"Economics, Econometrics and Finance",249854,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,31,Physics and Astronomy,232444,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,25,Materials Science,232422,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,32,Psychology,228715,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,16,Chemistry,227135,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,19,Earth and Planetary Sciences,161075,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,26,Mathematics,116313,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,28,Neuroscience,100209,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,36,Health Professions,93152,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,21,Energy,88728,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,24,Immunology and Microbiology,85097,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,18,Decision Sciences,75262,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,29,Nursing,51827,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,35,Dentistry,49264,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,30,"Pharmacology, Toxicology and Pharmaceutics",38416,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,15,Chemical Engineering,35631,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2013,34,Veterinary,12368,baseline,successful_cached,2026-12-18T00:33:31.957033+00:00
+,BASELINE_3a47e146f443,2014,33,Social Sciences,1660642,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,27,Medicine,1377279,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,12,Arts and Humanities,1091063,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,22,Engineering,861775,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,11,Agricultural and Biological Sciences,404204,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,17,Computer Science,399164,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,14,"Business, Management and Accounting",390805,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,23,Environmental Science,306360,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,unknown,unknown,303111,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,13,"Biochemistry, Genetics and Molecular Biology",294599,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,20,"Economics, Econometrics and Finance",258145,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,32,Psychology,239885,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,25,Materials Science,238664,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,31,Physics and Astronomy,232734,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,16,Chemistry,210076,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,19,Earth and Planetary Sciences,166620,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,26,Mathematics,123694,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,28,Neuroscience,101193,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,36,Health Professions,97921,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,21,Energy,93703,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,24,Immunology and Microbiology,86928,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,18,Decision Sciences,78649,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,29,Nursing,53349,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,35,Dentistry,52629,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,30,"Pharmacology, Toxicology and Pharmaceutics",38242,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,15,Chemical Engineering,36977,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2014,34,Veterinary,12823,baseline,successful_cached,2026-12-18T00:33:31.959008+00:00
+,BASELINE_3a47e146f443,2015,33,Social Sciences,1700552,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,27,Medicine,1427203,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,12,Arts and Humanities,1001985,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,22,Engineering,880244,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,11,Agricultural and Biological Sciences,435901,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,14,"Business, Management and Accounting",411399,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,17,Computer Science,402685,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,unknown,unknown,339245,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,23,Environmental Science,325835,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,13,"Biochemistry, Genetics and Molecular Biology",297597,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,20,"Economics, Econometrics and Finance",264989,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,32,Psychology,249492,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,25,Materials Science,246858,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,31,Physics and Astronomy,238190,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,16,Chemistry,214891,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,19,Earth and Planetary Sciences,167142,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,26,Mathematics,120542,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,36,Health Professions,103242,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,28,Neuroscience,101919,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,21,Energy,98124,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,24,Immunology and Microbiology,92202,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,18,Decision Sciences,77838,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,35,Dentistry,57235,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,29,Nursing,56133,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,30,"Pharmacology, Toxicology and Pharmaceutics",39716,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,15,Chemical Engineering,38424,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2015,34,Veterinary,13110,baseline,successful_cached,2026-12-18T00:33:31.961225+00:00
+,BASELINE_3a47e146f443,2016,33,Social Sciences,1741888,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,27,Medicine,1448159,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,12,Arts and Humanities,1051326,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,22,Engineering,888821,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,unknown,unknown,449850,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,11,Agricultural and Biological Sciences,447665,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,14,"Business, Management and Accounting",409647,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,17,Computer Science,406680,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,23,Environmental Science,367301,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,13,"Biochemistry, Genetics and Molecular Biology",310376,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,20,"Economics, Econometrics and Finance",259965,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,32,Psychology,253497,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,25,Materials Science,250519,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,31,Physics and Astronomy,240776,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,16,Chemistry,222690,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,19,Earth and Planetary Sciences,186793,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,26,Mathematics,124444,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,36,Health Professions,104371,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,28,Neuroscience,102531,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,21,Energy,99700,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,24,Immunology and Microbiology,95410,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,18,Decision Sciences,80268,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,35,Dentistry,56153,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,29,Nursing,56089,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,15,Chemical Engineering,42005,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,30,"Pharmacology, Toxicology and Pharmaceutics",40857,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2016,34,Veterinary,13081,baseline,successful_cached,2026-12-18T00:33:31.963072+00:00
+,BASELINE_3a47e146f443,2017,33,Social Sciences,1722833,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,27,Medicine,1482707,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,12,Arts and Humanities,1106729,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,22,Engineering,867974,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,11,Agricultural and Biological Sciences,459346,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,14,"Business, Management and Accounting",412548,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,17,Computer Science,403598,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,unknown,unknown,362885,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,23,Environmental Science,339417,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,13,"Biochemistry, Genetics and Molecular Biology",302128,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,32,Psychology,264031,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,20,"Economics, Econometrics and Finance",251563,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,25,Materials Science,243589,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,31,Physics and Astronomy,233841,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,16,Chemistry,203816,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,19,Earth and Planetary Sciences,174676,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,26,Mathematics,124469,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,28,Neuroscience,116264,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,36,Health Professions,106469,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,21,Energy,100617,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,24,Immunology and Microbiology,90383,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,18,Decision Sciences,80436,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,35,Dentistry,60934,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,29,Nursing,56588,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,30,"Pharmacology, Toxicology and Pharmaceutics",42192,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,15,Chemical Engineering,42161,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2017,34,Veterinary,14077,baseline,successful_cached,2026-12-18T00:33:31.964995+00:00
+,BASELINE_3a47e146f443,2018,33,Social Sciences,1697642,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,27,Medicine,1495435,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,12,Arts and Humanities,975110,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,22,Engineering,900389,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,11,Agricultural and Biological Sciences,483861,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,17,Computer Science,438788,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,14,"Business, Management and Accounting",420909,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,unknown,unknown,392908,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,23,Environmental Science,374149,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,13,"Biochemistry, Genetics and Molecular Biology",308054,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,32,Psychology,275471,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,20,"Economics, Econometrics and Finance",244221,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,25,Materials Science,243975,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,31,Physics and Astronomy,239068,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,16,Chemistry,200739,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,19,Earth and Planetary Sciences,184024,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,26,Mathematics,127243,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,36,Health Professions,107567,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,21,Energy,106641,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,28,Neuroscience,105587,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,24,Immunology and Microbiology,90559,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,18,Decision Sciences,84150,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,35,Dentistry,63032,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,29,Nursing,56735,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,30,"Pharmacology, Toxicology and Pharmaceutics",41640,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,15,Chemical Engineering,40263,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2018,34,Veterinary,14033,baseline,successful_cached,2026-12-18T00:33:31.966717+00:00
+,BASELINE_3a47e146f443,2019,33,Social Sciences,1754845,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,27,Medicine,1560213,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,12,Arts and Humanities,944938,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,22,Engineering,944255,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,unknown,unknown,556988,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,11,Agricultural and Biological Sciences,530892,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,17,Computer Science,465122,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,14,"Business, Management and Accounting",450539,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,23,Environmental Science,385268,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,13,"Biochemistry, Genetics and Molecular Biology",315798,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,32,Psychology,276367,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,25,Materials Science,252376,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,20,"Economics, Econometrics and Finance",249278,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,31,Physics and Astronomy,235162,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,16,Chemistry,201795,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,19,Earth and Planetary Sciences,189069,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,26,Mathematics,127720,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,36,Health Professions,114729,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,21,Energy,112511,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,28,Neuroscience,109555,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,24,Immunology and Microbiology,96710,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,18,Decision Sciences,87611,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,35,Dentistry,62580,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,29,Nursing,60975,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,30,"Pharmacology, Toxicology and Pharmaceutics",44170,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,15,Chemical Engineering,41358,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2019,34,Veterinary,13721,baseline,successful_cached,2026-12-18T00:33:31.968286+00:00
+,BASELINE_3a47e146f443,2020,33,Social Sciences,1839791,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,27,Medicine,1691365,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,12,Arts and Humanities,942525,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,22,Engineering,919979,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,unknown,unknown,746278,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,11,Agricultural and Biological Sciences,522737,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,17,Computer Science,465883,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,14,"Business, Management and Accounting",437652,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,23,Environmental Science,413727,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,13,"Biochemistry, Genetics and Molecular Biology",375124,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,32,Psychology,290895,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,25,Materials Science,272074,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,20,"Economics, Econometrics and Finance",258177,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,31,Physics and Astronomy,227270,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,16,Chemistry,215267,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,19,Earth and Planetary Sciences,180156,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,26,Mathematics,151999,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,36,Health Professions,117808,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,21,Energy,113372,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,28,Neuroscience,109913,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,24,Immunology and Microbiology,93141,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,18,Decision Sciences,86490,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,35,Dentistry,66803,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,29,Nursing,60033,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,30,"Pharmacology, Toxicology and Pharmaceutics",49812,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,15,Chemical Engineering,42425,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2020,34,Veterinary,13400,baseline,successful_cached,2026-12-18T00:33:31.970723+00:00
+,BASELINE_3a47e146f443,2021,33,Social Sciences,1680409,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,27,Medicine,1626277,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,12,Arts and Humanities,1043182,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,22,Engineering,894565,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,unknown,unknown,641503,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,11,Agricultural and Biological Sciences,516333,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,17,Computer Science,465665,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,23,Environmental Science,406333,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,14,"Business, Management and Accounting",397463,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,13,"Biochemistry, Genetics and Molecular Biology",326811,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,32,Psychology,281135,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,25,Materials Science,240678,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,20,"Economics, Econometrics and Finance",232911,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,31,Physics and Astronomy,208503,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,16,Chemistry,195592,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,19,Earth and Planetary Sciences,178009,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,26,Mathematics,145252,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,21,Energy,112312,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,36,Health Professions,108125,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,28,Neuroscience,105491,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,24,Immunology and Microbiology,85363,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,18,Decision Sciences,83458,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,35,Dentistry,65705,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,29,Nursing,56415,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,30,"Pharmacology, Toxicology and Pharmaceutics",48807,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,15,Chemical Engineering,40357,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2021,34,Veterinary,13426,baseline,successful_cached,2026-12-18T00:33:31.972357+00:00
+,BASELINE_3a47e146f443,2022,27,Medicine,1558751,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,33,Social Sciences,1512306,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,22,Engineering,861183,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,13,"Biochemistry, Genetics and Molecular Biology",742238,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,12,Arts and Humanities,741128,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,unknown,unknown,602263,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,11,Agricultural and Biological Sciences,574434,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,17,Computer Science,466439,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,23,Environmental Science,451589,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,14,"Business, Management and Accounting",385069,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,32,Psychology,263013,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,25,Materials Science,235925,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,20,"Economics, Econometrics and Finance",214537,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,31,Physics and Astronomy,193041,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,16,Chemistry,187655,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,19,Earth and Planetary Sciences,168080,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,26,Mathematics,131341,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,21,Energy,114363,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,36,Health Professions,107379,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,28,Neuroscience,99526,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,24,Immunology and Microbiology,85178,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,18,Decision Sciences,82392,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,35,Dentistry,62730,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,29,Nursing,52994,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,30,"Pharmacology, Toxicology and Pharmaceutics",50798,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,15,Chemical Engineering,40124,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2022,34,Veterinary,12657,baseline,successful_cached,2026-12-18T00:33:31.974287+00:00
+,BASELINE_3a47e146f443,2023,33,Social Sciences,1642813,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,27,Medicine,1631505,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,12,Arts and Humanities,1080195,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,22,Engineering,932356,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,11,Agricultural and Biological Sciences,670897,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,unknown,unknown,563219,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,17,Computer Science,537486,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,23,Environmental Science,500597,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,14,"Business, Management and Accounting",451343,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,13,"Biochemistry, Genetics and Molecular Biology",310204,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,32,Psychology,282810,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,25,Materials Science,246570,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,20,"Economics, Econometrics and Finance",233299,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,31,Physics and Astronomy,203454,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,16,Chemistry,192306,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,19,Earth and Planetary Sciences,158729,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,26,Mathematics,128426,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,24,Immunology and Microbiology,125804,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,21,Energy,121469,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,36,Health Professions,117134,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,28,Neuroscience,105324,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,18,Decision Sciences,90473,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,35,Dentistry,65672,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,29,Nursing,57232,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,30,"Pharmacology, Toxicology and Pharmaceutics",52889,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,15,Chemical Engineering,41541,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2023,34,Veterinary,13758,baseline,successful_cached,2026-12-18T00:33:31.976407+00:00
+,BASELINE_3a47e146f443,2024,33,Social Sciences,1765787,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,27,Medicine,1728782,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,22,Engineering,1035771,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,12,Arts and Humanities,867489,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,11,Agricultural and Biological Sciences,863561,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,17,Computer Science,620033,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,unknown,unknown,566392,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,14,"Business, Management and Accounting",510576,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,23,Environmental Science,406086,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,32,Psychology,308412,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,13,"Biochemistry, Genetics and Molecular Biology",306234,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,25,Materials Science,270843,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,20,"Economics, Econometrics and Finance",247277,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,31,Physics and Astronomy,216748,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,16,Chemistry,156714,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,19,Earth and Planetary Sciences,145649,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,21,Energy,139247,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,26,Mathematics,133206,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,36,Health Professions,132415,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,28,Neuroscience,113424,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,18,Decision Sciences,100772,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,24,Immunology and Microbiology,94613,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,35,Dentistry,72116,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,29,Nursing,59459,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,30,"Pharmacology, Toxicology and Pharmaceutics",58198,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,15,Chemical Engineering,46866,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2024,34,Veterinary,15247,baseline,successful_cached,2026-12-18T00:33:31.978184+00:00
+,BASELINE_3a47e146f443,2025,33,Social Sciences,2101810,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,27,Medicine,1937928,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,11,Agricultural and Biological Sciences,1709340,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,unknown,unknown,1590537,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,22,Engineering,1178409,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,12,Arts and Humanities,972952,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,17,Computer Science,778666,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,14,"Business, Management and Accounting",619441,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,23,Environmental Science,588651,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,32,Psychology,368302,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,13,"Biochemistry, Genetics and Molecular Biology",341485,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,25,Materials Science,304336,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,19,Earth and Planetary Sciences,293881,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,20,"Economics, Econometrics and Finance",287381,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,31,Physics and Astronomy,263460,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,16,Chemistry,181042,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,21,Energy,158732,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,26,Mathematics,152259,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,36,Health Professions,149392,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,28,Neuroscience,133822,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,18,Decision Sciences,120666,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,24,Immunology and Microbiology,105199,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,35,Dentistry,83363,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,29,Nursing,67332,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,30,"Pharmacology, Toxicology and Pharmaceutics",65124,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,15,Chemical Engineering,51804,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2025,34,Veterinary,18954,baseline,successful_cached,2026-12-18T00:33:31.980047+00:00
+,BASELINE_3a47e146f443,2026,unknown,unknown,3870845,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,11,Agricultural and Biological Sciences,3285975,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,33,Social Sciences,2309393,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,27,Medicine,2147596,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,22,Engineering,1284867,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,17,Computer Science,1132934,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,12,Arts and Humanities,1112243,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,23,Environmental Science,1058443,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,14,"Business, Management and Accounting",670166,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,31,Physics and Astronomy,502846,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,19,Earth and Planetary Sciences,438487,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,13,"Biochemistry, Genetics and Molecular Biology",430315,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,32,Psychology,414768,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,20,"Economics, Econometrics and Finance",349160,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,25,Materials Science,325675,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,26,Mathematics,279517,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,16,Chemistry,231365,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,36,Health Professions,170018,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,21,Energy,166172,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,28,Neuroscience,158460,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,18,Decision Sciences,156440,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,24,Immunology and Microbiology,126756,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,35,Dentistry,86781,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,30,"Pharmacology, Toxicology and Pharmaceutics",85532,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,29,Nursing,72438,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,15,Chemical Engineering,54842,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
+,BASELINE_3a47e146f443,2026,34,Veterinary,16584,baseline,successful_cached,2026-12-18T00:33:31.981666+00:00
