@@ -1,0 +1,4 @@
+period_start,field_assignments,breadth,breadth_min_5,shannon_entropy,effective_disciplines,dominant_field_id,dominant_field_share,js_divergence_previous_period,low_count_lt_100
+2015,4,4,0,1.3862943611198906,4.0,3211,0.25,,True
+2020,25,11,2,2.1093963771161284,8.243263959800277,3205,0.28,0.6930826659647432,True
+2025,42,16,3,2.5572434778517192,12.900208549330547,4203,0.16666666666666666,0.29104995378122256,True

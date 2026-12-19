@@ -1,16 +1,16 @@
 # Cross-disciplinary trajectories of mathematical models
 
-**Exploratory OpenAlex results | 1980–2026 | 37 model categories**
+**Exploratory OpenAlex results | 1980–2026 | 43 model categories**
 
 ## 1. Scope and methods
 
-The analysis uses 26 classified fields, excluding unknown field assignments. The source is `model_field_year_counts.csv`, checked for unique model–field–year rows, nonnegative counts and consistent baselines by the supplied computation script. Counts are query matches, not verified applications. The main comparison uses complete five-year windows 2010–2014, 2015–2019 and 2020–2024; 2025–2026 is retained in annual and period data but excluded from the main comparison. The source has 46,953 model–field–year rows including unknown fields, 1,739 annual model observations and 370 five-year model observations.
+The analysis uses 26 classified fields, excluding unknown field assignments. The source is `model_field_year_counts.csv`, checked for unique model–field–year rows, nonnegative counts and consistent baselines by the supplied computation script. Counts are query matches, not verified applications. The main comparison uses complete five-year windows 2010–2014, 2015–2019 and 2020–2024; 2025–2026 is retained in annual and period data but excluded from the main comparison. The source has 54,567 model–field–year rows including unknown fields, 2,021 annual model observations and 430 five-year model observations.
 
 For pooled counts $n_f$ and field baselines $N_f$, let $p_f=n_f/\sum_f n_f$. Shannon entropy $H=-\sum_f p_f\ln p_f$, normalized entropy $H/\ln(26)$, effective disciplines $D=\exp(H)$, breadth $B=\sum_f 1(n_f>0)$, and prevalence $10^4 n_f/N_f$. The normalized Jensen–Shannon divergence (JSD) is $[H((p+q)/2)-(H(p)+H(q))/2]/\ln 2$. Zero-count entropy is undefined. The equal-field sensitivity measure computes entropy after normalizing within-field prevalence across fields. Counts below 100 are flagged, not excluded.
 
 ## 2. Main findings
 
-- 28 of 37 models increased in effective disciplinary diversity, 9 decreased, and 23 increased by more than 0.5 effective disciplines between 2015–2019 and 2020–2024.
+- 31 of 43 models increased in effective disciplinary diversity, 12 decreased, and 25 increased by more than 0.5 effective disciplines between 2015–2019 and 2020–2024.
 
 - Aitchison geometry and Shapley value analysis have the largest normalized JSD in the sample. Their diversity changes are opposite in direction.
 
@@ -35,7 +35,9 @@ For pooled counts $n_f$ and field baselines $N_f$, let $p_f=n_f/\sum_f n_f$. Sha
 | Causal inference                    |       37922 |          9.378 |       69320 |         14.871 |      144432 |         29.284 |                           1.969 |
 | Extreme gradient boosting           |          98 |          0.024 |        5880 |          1.261 |      108741 |         22.048 |                          17.479 |
 | Mediation analysis                  |        8350 |          2.065 |       27330 |          5.863 |       88662 |         17.976 |                           3.066 |
+| Shannon entropy                     |       21625 |          5.348 |       41847 |          8.977 |       84899 |         17.214 |                           1.917 |
 | Bayesian networks                   |       27099 |          6.702 |       45927 |          9.852 |       84540 |         17.141 |                           1.740 |
+| Hidden markov models                |       37700 |          9.323 |       56877 |         12.202 |       76409 |         15.492 |                           1.270 |
 | Gradient boosted decision trees     |         957 |          0.237 |        9336 |          2.003 |       74285 |         15.062 |                           7.520 |
 | Nonlinear regression                |       31071 |          7.684 |       48224 |         10.345 |       73519 |         14.906 |                           1.441 |
 | LASSO regression                    |        5754 |          1.423 |       17077 |          3.663 |       64745 |         13.127 |                           3.583 |
@@ -48,15 +50,19 @@ For pooled counts $n_f$ and field baselines $N_f$, let $p_f=n_f/\sum_f n_f$. Sha
 | Light gradient boosting             |          14 |          0.003 |         770 |          0.165 |       27760 |          5.628 |                          34.074 |
 | Nonnegative matrix factorisation    |        5734 |          1.418 |       14124 |          3.030 |       23843 |          4.834 |                           1.595 |
 | Co occurrence networks              |         626 |          0.155 |        3168 |          0.680 |       22040 |          4.469 |                           6.575 |
+| Ising model                         |       10743 |          2.657 |       15407 |          3.305 |       21713 |          4.402 |                           1.332 |
 | Weighted network analysis           |        1115 |          0.276 |        4959 |          1.064 |       20649 |          4.187 |                           3.935 |
 | Markov random fields                |       11914 |          2.946 |       17813 |          3.821 |       19719 |          3.998 |                           1.046 |
 | Canonical correlation analysis      |        6120 |          1.514 |       11255 |          2.414 |       18928 |          3.838 |                           1.589 |
 | Shapley value analysis              |        2581 |          0.638 |        3820 |          0.819 |       18049 |          3.659 |                           4.466 |
 | Multi block data integration        |        1487 |          0.368 |        3915 |          0.840 |       13355 |          2.708 |                           3.224 |
+| Lotka volterra models               |        6422 |          1.588 |        8373 |          1.796 |       11994 |          2.432 |                           1.354 |
+| Percolation theory                  |        7641 |          1.890 |       10050 |          2.156 |       11817 |          2.396 |                           1.111 |
 | Elastic net                         |         964 |          0.238 |        4024 |          0.863 |       10338 |          2.096 |                           2.428 |
 | Gaussian graphical models           |        2250 |          0.556 |        4400 |          0.944 |        7190 |          1.458 |                           1.544 |
 | Counterfactual causal models        |         967 |          0.239 |        2419 |          0.519 |        6439 |          1.306 |                           2.516 |
 | Sparse inverse covariance           |         904 |          0.224 |        2572 |          0.552 |        4091 |          0.829 |                           1.503 |
+| Kuramoto model                      |        1473 |          0.364 |        2693 |          0.578 |        3993 |          0.810 |                           1.401 |
 | Centered log ratio                  |         163 |          0.040 |         794 |          0.170 |        3666 |          0.743 |                           4.364 |
 | Log ratio analysis                  |         318 |          0.079 |         900 |          0.193 |        2039 |          0.413 |                           2.141 |
 | Bayesian structural equation models |         287 |          0.071 |         768 |          0.165 |        2003 |          0.406 |                           2.465 |
@@ -82,6 +88,7 @@ Table 1. Classified matches and rates per 10,000 classified publications; growth
 | Gradient boosted decision trees     |     9.485 |    11.454 |    13.068 |        2.570 |          0.789 |     1.613 |        26 |           26 |
 | Canonical correlation analysis      |    13.675 |    11.970 |    12.827 |        2.552 |          0.783 |     0.858 |        26 |           26 |
 | Causal inference                    |    12.229 |    12.403 |    12.524 |        2.528 |          0.776 |     0.120 |        26 |           26 |
+| Shannon entropy                     |    12.074 |    12.835 |    12.425 |        2.520 |          0.773 |    -0.410 |        26 |           26 |
 | Random forest                       |    10.372 |    10.898 |    12.418 |        2.519 |          0.773 |     1.520 |        26 |           26 |
 | Extreme gradient boosting           |    15.102 |    10.576 |    12.244 |        2.505 |          0.769 |     1.667 |        26 |           26 |
 | Light gradient boosting             |    10.402 |     8.737 |    11.791 |        2.467 |          0.757 |     3.054 |        26 |           25 |
@@ -95,11 +102,13 @@ Table 1. Classified matches and rates per 10,000 classified publications; growth
 | Log ratio analysis                  |     9.969 |    10.972 |    10.866 |        2.386 |          0.732 |    -0.105 |        25 |           21 |
 | Bayesian networks                   |     7.491 |     9.605 |    10.798 |        2.379 |          0.730 |     1.193 |        26 |           26 |
 | Latent variable models              |    10.973 |    10.208 |    10.717 |        2.372 |          0.728 |     0.509 |        26 |           25 |
+| Percolation theory                  |    10.502 |    10.431 |    10.641 |        2.365 |          0.726 |     0.210 |        25 |           23 |
 | Partial least squares               |    13.876 |    13.251 |    10.547 |        2.356 |          0.723 |    -2.704 |        26 |           26 |
 | Generalized additive models         |     9.211 |     9.694 |    10.247 |        2.327 |          0.714 |     0.553 |        26 |           26 |
 | Shapley value analysis              |     6.022 |     7.561 |    10.234 |        2.326 |          0.714 |     2.673 |        26 |           25 |
 | Bayesian structural equation models |    11.233 |    10.155 |    10.175 |        2.320 |          0.712 |     0.020 |        22 |           17 |
 | LASSO regression                    |     7.778 |    11.085 |    10.116 |        2.314 |          0.710 |    -0.969 |        26 |           26 |
+| Hidden markov models                |     7.184 |     8.406 |     9.885 |        2.291 |          0.703 |     1.479 |        26 |           26 |
 | Aitchison geometry                  |     8.215 |    10.758 |     9.356 |        2.236 |          0.686 |    -1.402 |        24 |           20 |
 | Dirichlet multinomial               |     7.588 |     7.441 |     9.155 |        2.214 |          0.680 |     1.715 |        23 |           17 |
 | Mediation analysis                  |     8.405 |     8.397 |     8.783 |        2.173 |          0.667 |     0.386 |        26 |           26 |
@@ -110,11 +119,14 @@ Table 1. Classified matches and rates per 10,000 classified publications; growth
 | Directed acyclic graphs             |     5.445 |     6.641 |     7.853 |        2.061 |          0.633 |     1.212 |        26 |           26 |
 | Markov random fields                |     4.481 |     5.447 |     7.160 |        1.969 |          0.604 |     1.713 |        26 |           24 |
 | Sparse network estimation           |     4.686 |     5.375 |     6.400 |        1.856 |          0.570 |     1.026 |        15 |           11 |
+| Kuramoto model                      |     5.877 |     5.288 |     6.159 |        1.818 |          0.558 |     0.871 |        22 |           20 |
 | Weighted network analysis           |     7.132 |     6.157 |     5.312 |        1.670 |          0.513 |    -0.846 |        26 |           24 |
 | Multi block data integration        |     4.445 |     4.517 |     5.158 |        1.641 |          0.504 |     0.641 |        26 |           25 |
+| Lotka volterra models               |     4.181 |     5.002 |     4.989 |        1.607 |          0.493 |    -0.013 |        26 |           21 |
+| Ising model                         |     4.356 |     4.670 |     4.501 |        1.504 |          0.462 |    -0.169 |        25 |           23 |
 | Supervised matrix factorisation     |     1.624 |     2.215 |     2.989 |        1.095 |          0.336 |     0.774 |        11 |            3 |
 
-Table 2. Diversity indicators for all 37 models. H and breadth refer to 2020–2024.
+Table 2. Diversity indicators for all 43 models. H and breadth refer to 2020–2024.
 
 ![Figure 4. Diversity change, 2015–2019 to 2020–2024.](figures/04_change.png)
 
@@ -126,9 +138,9 @@ Table 2. Diversity indicators for all 37 models. H and breadth refer to 2020–2
 
 *Figure 5. Redistribution across all models, ranked by JSD.*
 
-![Figure 6. Diversity change versus redistribution; all 37 models.](figures/06_redistribution_scatter.png)
+![Figure 6. Diversity change versus redistribution; all 43 models.](figures/06_redistribution_scatter.png)
 
-*Figure 6. Diversity change versus redistribution; all 37 models.*
+*Figure 6. Diversity change versus redistribution; all 43 models.*
 
 | Model                               |   Delta D |   JSD | Dominant 2015–19                             | Dominant 2020–24                             |   Adjusted D previous |   Adjusted D latest |
 |:------------------------------------|----------:|------:|:---------------------------------------------|:---------------------------------------------|----------------------:|--------------------:|
@@ -164,11 +176,17 @@ Table 2. Diversity indicators for all 37 models. H and breadth refer to 2020–2
 | Causal inference                    |     0.120 | 0.011 | Social Sciences                              | Medicine                                     |                13.900 |              15.172 |
 | Markov random fields                |     1.713 | 0.009 | Computer Science                             | Computer Science                             |                 7.368 |              10.034 |
 | Generalized additive models         |     0.553 | 0.008 | Environmental Science                        | Environmental Science                        |                11.471 |              13.567 |
+| Shannon entropy                     |    -0.410 | 0.008 | Environmental Science                        | Agricultural and Biological Sciences         |                16.215 |              17.081 |
 | Mediation analysis                  |     0.386 | 0.008 | Medicine                                     | Medicine                                     |                10.967 |              11.516 |
 | Compositional data analysis         |     0.476 | 0.007 | Agricultural and Biological Sciences         | Agricultural and Biological Sciences         |                14.883 |              16.292 |
+| Hidden markov models                |     1.479 | 0.007 | Computer Science                             | Computer Science                             |                11.256 |              13.646 |
+| Kuramoto model                      |     0.871 | 0.005 | Physics and Astronomy                        | Physics and Astronomy                        |                 4.628 |               5.099 |
+| Percolation theory                  |     0.210 | 0.004 | Engineering                                  | Engineering                                  |                11.064 |              10.662 |
+| Ising model                         |    -0.169 | 0.003 | Physics and Astronomy                        | Physics and Astronomy                        |                 4.512 |               3.879 |
 | Latent variable models              |     0.509 | 0.003 | Computer Science                             | Computer Science                             |                 9.691 |              11.027 |
 | Structural equation modeling        |    -0.035 | 0.003 | Business, Management and Accounting          | Business, Management and Accounting          |                 8.650 |               8.876 |
 | Nonlinear regression                |     0.001 | 0.003 | Medicine                                     | Medicine                                     |                18.559 |              19.936 |
+| Lotka volterra models               |    -0.013 | 0.002 | Mathematics                                  | Mathematics                                  |                 2.786 |               2.874 |
 
 Table 3. Redistribution, leading fields and equal-field sensitivity analysis.
 
@@ -271,3 +289,6 @@ The results establish a historical descriptive baseline for studying how mathema
 ## 11. Reproducibility and files
 
 The accompanying `data/` directory contains the annual, five-year and summary entropy tables, the original processed model and field baseline counts, raw query counts, and pooled field-period prevalence. `compute_model_entropy.py` reproduces the core metrics; `build_report.py` reproduces this report and figures (requires pandas, numpy, matplotlib and tabulate). Figures are actual plots from the data; earlier conceptual schematics are not empirical figures and are omitted. All rates use the proposal’s per-10,000 convention. Model display names are lightly formatted from query identifiers. No external sources were added to this export.
+
+## 12. Additional Travelmath inputs
+Six disjoint OpenAlex model categories were added, with identical baseline counts across all 1,269 field-year keys. Their raw counts and manifest are retained in `data/`. The original 37 categories were retained unchanged in the core analysis. The separate `dimensions/` directory contains the Dirichlet and microbiome publication exports, reconstructed field-year counts, annual publication/citation totals and annual/five-year diversity metrics. The 451 Dirichlet aggregate rows exactly agree with the reconstructed counts. Dimensions field assignments can overlap and use ANZSRC, not OpenAlex primary fields; the supplied export samples cannot establish full-query prevalence. See `dimensions/README.md` for limitations and reproduction details.

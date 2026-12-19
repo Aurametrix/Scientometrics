@@ -1,0 +1,899 @@
+publication_id,year,field_id,field_name
+pub.1203387767,2026,4905,Statistics
+pub.1203387767,2026,49,Mathematical Sciences
+pub.1194129930,2025,42,Health Sciences
+pub.1194129930,2025,32,Biomedical and Clinical Sciences
+pub.1185657916,2025,4905,Statistics
+pub.1185657916,2025,49,Mathematical Sciences
+pub.1031307715,2015,3107,Microbiology
+pub.1031307715,2015,31,Biological Sciences
+pub.1163679118,2023,42,Health Sciences
+pub.1163679118,2023,32,Biomedical and Clinical Sciences
+pub.1163679118,2023,4202,Epidemiology
+pub.1163679118,2023,3202,Clinical Sciences
+pub.1199461132,2026,3009,Veterinary Sciences
+pub.1199461132,2026,30,"Agricultural, Veterinary and Food Sciences"
+pub.1208392597,2026,4611,Machine Learning
+pub.1208392597,2026,46,Information and Computing Sciences
+pub.1140312680,2021,4905,Statistics
+pub.1140312680,2021,49,Mathematical Sciences
+pub.1091690141,2017,3107,Microbiology
+pub.1091690141,2017,31,Biological Sciences
+pub.1207129621,2026,3105,Genetics
+pub.1207129621,2026,31,Biological Sciences
+pub.1134515851,2021,32,Biomedical and Clinical Sciences
+pub.1134515851,2021,3207,Medical Microbiology
+pub.1048473101,2011,42,Health Sciences
+pub.1048473101,2011,4202,Epidemiology
+pub.1158159572,2023,42,Health Sciences
+pub.1158159572,2023,4206,Public Health
+pub.1208965757,2026,3101,Biochemistry and Cell Biology
+pub.1208965757,2026,3107,Microbiology
+pub.1208965757,2026,31,Biological Sciences
+pub.1119961944,2019,42,Health Sciences
+pub.1119961944,2019,4206,Public Health
+pub.1191016512,2025,3102,Bioinformatics and Computational Biology
+pub.1191016512,2025,31,Biological Sciences
+pub.1006723312,2012,4905,Statistics
+pub.1006723312,2012,49,Mathematical Sciences
+pub.1131401206,2020,3102,Bioinformatics and Computational Biology
+pub.1131401206,2020,3105,Genetics
+pub.1131401206,2020,31,Biological Sciences
+pub.1028285264,2014,3204,Immunology
+pub.1028285264,2014,32,Biomedical and Clinical Sciences
+pub.1028285264,2014,3207,Medical Microbiology
+pub.1007297886,2014,4105,Pollution and Contamination
+pub.1007297886,2014,41,Environmental Sciences
+pub.1137227921,2021,30,"Agricultural, Veterinary and Food Sciences"
+pub.1137227921,2021,3003,Animal Production
+pub.1037040251,2012,32,Biomedical and Clinical Sciences
+pub.1037040251,2012,3202,Clinical Sciences
+pub.1023876763,2015,4402,Criminology
+pub.1023876763,2015,44,Human Society
+pub.1125486492,2020,3204,Immunology
+pub.1125486492,2020,32,Biomedical and Clinical Sciences
+pub.1125486492,2020,3207,Medical Microbiology
+pub.1125486492,2020,3202,Clinical Sciences
+pub.1083374700,1999,32,Biomedical and Clinical Sciences
+pub.1083374700,1999,3212,Ophthalmology and Optometry
+pub.1004914561,2002,4905,Statistics
+pub.1004914561,2002,49,Mathematical Sciences
+pub.1207212344,2026,32,Biomedical and Clinical Sciences
+pub.1207212344,2026,3202,Clinical Sciences
+pub.1060100443,2007,3108,Plant Biology
+pub.1060100443,2007,3107,Microbiology
+pub.1060100443,2007,31,Biological Sciences
+pub.1182888624,2024,32,Biomedical and Clinical Sciences
+pub.1182888624,2024,3202,Clinical Sciences
+pub.1171461204,2024,42,Health Sciences
+pub.1171461204,2024,4205,Nursing
+pub.1171461204,2024,4206,Public Health
+pub.1171461204,2024,4203,Health Services and Systems
+pub.1198877431,2026,32,Biomedical and Clinical Sciences
+pub.1198877431,2026,3211,Oncology and Carcinogenesis
+pub.1198877431,2026,3202,Clinical Sciences
+pub.1205230617,2026,32,Biomedical and Clinical Sciences
+pub.1205230617,2026,3203,Dentistry
+pub.1009634645,2010,4901,Applied Mathematics
+pub.1009634645,2010,49,Mathematical Sciences
+pub.1022285616,2011,32,Biomedical and Clinical Sciences
+pub.1022285616,2011,3211,Oncology and Carcinogenesis
+pub.1046135631,2011,32,Biomedical and Clinical Sciences
+pub.1046135631,2011,3202,Clinical Sciences
+pub.1007882796,2011,32,Biomedical and Clinical Sciences
+pub.1007882796,2011,3207,Medical Microbiology
+pub.1205272025,2026,42,Health Sciences
+pub.1205272025,2026,4206,Public Health
+pub.1018972285,2016,32,Biomedical and Clinical Sciences
+pub.1018972285,2016,3207,Medical Microbiology
+pub.1018972285,2016,3215,Reproductive Medicine
+pub.1157026589,2023,32,Biomedical and Clinical Sciences
+pub.1157026589,2023,3207,Medical Microbiology
+pub.1157026589,2023,3202,Clinical Sciences
+pub.1007008003,1984,32,Biomedical and Clinical Sciences
+pub.1007008003,1984,3202,Clinical Sciences
+pub.1200959462,2026,4207,Sports Science and Exercise
+pub.1200959462,2026,42,Health Sciences
+pub.1079215272,1989,32,Biomedical and Clinical Sciences
+pub.1079215272,1989,3202,Clinical Sciences
+pub.1023965603,2008,32,Biomedical and Clinical Sciences
+pub.1023965603,2008,3207,Medical Microbiology
+pub.1023709588,2001,32,Biomedical and Clinical Sciences
+pub.1023709588,2001,3202,Clinical Sciences
+pub.1019592227,1993,32,Biomedical and Clinical Sciences
+pub.1019592227,1993,3202,Clinical Sciences
+pub.1141124805,2021,3204,Immunology
+pub.1141124805,2021,32,Biomedical and Clinical Sciences
+pub.1141124805,2021,3207,Medical Microbiology
+pub.1141124805,2021,3202,Clinical Sciences
+pub.1091237549,2017,32,Biomedical and Clinical Sciences
+pub.1091237549,2017,3202,Clinical Sciences
+pub.1083318913,1998,32,Biomedical and Clinical Sciences
+pub.1083318913,1998,3202,Clinical Sciences
+pub.1083051794,1996,32,Biomedical and Clinical Sciences
+pub.1083051794,1996,3202,Clinical Sciences
+pub.1199572514,2026,42,Health Sciences
+pub.1199572514,2026,4206,Public Health
+pub.1024590255,2005,3204,Immunology
+pub.1024590255,2005,32,Biomedical and Clinical Sciences
+pub.1041736543,1980,32,Biomedical and Clinical Sciences
+pub.1041736543,1980,3202,Clinical Sciences
+pub.1083732828,2016,3204,Immunology
+pub.1083732828,2016,32,Biomedical and Clinical Sciences
+pub.1083732828,2016,3207,Medical Microbiology
+pub.1086120496,2017,32,Biomedical and Clinical Sciences
+pub.1086120496,2017,3202,Clinical Sciences
+pub.1023291702,1989,42,Health Sciences
+pub.1023291702,1989,52,Psychology
+pub.1029930923,2016,32,Biomedical and Clinical Sciences
+pub.1029930923,2016,3202,Clinical Sciences
+pub.1208220397,2026,32,Biomedical and Clinical Sciences
+pub.1208220397,2026,3202,Clinical Sciences
+pub.1128447897,2020,32,Biomedical and Clinical Sciences
+pub.1128447897,2020,3202,Clinical Sciences
+pub.1199900378,2026,4905,Statistics
+pub.1199900378,2026,49,Mathematical Sciences
+pub.1033621216,2005,32,Biomedical and Clinical Sciences
+pub.1033621216,2005,3202,Clinical Sciences
+pub.1024470967,1998,32,Biomedical and Clinical Sciences
+pub.1024470967,1998,3203,Dentistry
+pub.1079032695,1989,3204,Immunology
+pub.1079032695,1989,32,Biomedical and Clinical Sciences
+pub.1050372018,2006,32,Biomedical and Clinical Sciences
+pub.1050372018,2006,3207,Medical Microbiology
+pub.1011433586,2008,3204,Immunology
+pub.1011433586,2008,32,Biomedical and Clinical Sciences
+pub.1011433586,2008,3207,Medical Microbiology
+pub.1072243997,2013,32,Biomedical and Clinical Sciences
+pub.1072243997,2013,3202,Clinical Sciences
+pub.1023863653,1990,32,Biomedical and Clinical Sciences
+pub.1023863653,1990,3202,Clinical Sciences
+pub.1122098272,2019,3204,Immunology
+pub.1122098272,2019,32,Biomedical and Clinical Sciences
+pub.1122098272,2019,3207,Medical Microbiology
+pub.1122098272,2019,31,Biological Sciences
+pub.1209513760,2026,3204,Immunology
+pub.1209513760,2026,32,Biomedical and Clinical Sciences
+pub.1209513760,2026,3202,Clinical Sciences
+pub.1204921321,2026,32,Biomedical and Clinical Sciences
+pub.1204921321,2026,3202,Clinical Sciences
+pub.1006404357,2013,3204,Immunology
+pub.1006404357,2013,32,Biomedical and Clinical Sciences
+pub.1006404357,2013,3207,Medical Microbiology
+pub.1006404357,2013,3202,Clinical Sciences
+pub.1143527759,2021,42,Health Sciences
+pub.1143527759,2021,32,Biomedical and Clinical Sciences
+pub.1143527759,2021,4206,Public Health
+pub.1143527759,2021,3207,Medical Microbiology
+pub.1158554231,2023,32,Biomedical and Clinical Sciences
+pub.1158554231,2023,3202,Clinical Sciences
+pub.1051469538,2015,3204,Immunology
+pub.1051469538,2015,32,Biomedical and Clinical Sciences
+pub.1051469538,2015,3207,Medical Microbiology
+pub.1199156444,2026,5104,Condensed Matter Physics
+pub.1199156444,2026,4016,Materials Engineering
+pub.1199156444,2026,40,Engineering
+pub.1199156444,2026,4018,Nanotechnology
+pub.1199156444,2026,51,Physical Sciences
+pub.1067170092,2004,32,Biomedical and Clinical Sciences
+pub.1067170092,2004,3215,Reproductive Medicine
+pub.1067170092,2004,3202,Clinical Sciences
+pub.1189308196,2025,3204,Immunology
+pub.1189308196,2025,32,Biomedical and Clinical Sciences
+pub.1189308196,2025,3207,Medical Microbiology
+pub.1140443370,2021,32,Biomedical and Clinical Sciences
+pub.1140443370,2021,3202,Clinical Sciences
+pub.1012670057,2009,4905,Statistics
+pub.1012670057,2009,49,Mathematical Sciences
+pub.1182130266,2024,32,Biomedical and Clinical Sciences
+pub.1182130266,2024,3202,Clinical Sciences
+pub.1021088090,2014,3204,Immunology
+pub.1021088090,2014,32,Biomedical and Clinical Sciences
+pub.1021088090,2014,3207,Medical Microbiology
+pub.1021088090,2014,3202,Clinical Sciences
+pub.1053505067,2005,3204,Immunology
+pub.1053505067,2005,32,Biomedical and Clinical Sciences
+pub.1053505067,2005,3207,Medical Microbiology
+pub.1038127100,2013,32,Biomedical and Clinical Sciences
+pub.1038127100,2013,3202,Clinical Sciences
+pub.1132779368,2020,32,Biomedical and Clinical Sciences
+pub.1132779368,2020,3202,Clinical Sciences
+pub.1051951761,1996,3204,Immunology
+pub.1051951761,1996,32,Biomedical and Clinical Sciences
+pub.1051951761,1996,3207,Medical Microbiology
+pub.1051951761,1996,3202,Clinical Sciences
+pub.1186836424,2025,34,Chemical Sciences
+pub.1186836424,2025,31,Biological Sciences
+pub.1186836424,2025,3403,Macromolecular and Materials Chemistry
+pub.1167119030,2023,3105,Genetics
+pub.1167119030,2023,32,Biomedical and Clinical Sciences
+pub.1167119030,2023,31,Biological Sciences
+pub.1167119030,2023,3202,Clinical Sciences
+pub.1027419043,2010,3204,Immunology
+pub.1027419043,2010,32,Biomedical and Clinical Sciences
+pub.1027419043,2010,3207,Medical Microbiology
+pub.1004822164,1986,32,Biomedical and Clinical Sciences
+pub.1004822164,1986,3202,Clinical Sciences
+pub.1205697728,2026,3204,Immunology
+pub.1205697728,2026,32,Biomedical and Clinical Sciences
+pub.1205697728,2026,3211,Oncology and Carcinogenesis
+pub.1199160204,2026,32,Biomedical and Clinical Sciences
+pub.1199160204,2026,3215,Reproductive Medicine
+pub.1027215859,2014,32,Biomedical and Clinical Sciences
+pub.1027215859,2014,3212,Ophthalmology and Optometry
+pub.1154207900,2023,42,Health Sciences
+pub.1154207900,2023,32,Biomedical and Clinical Sciences
+pub.1154207900,2023,4206,Public Health
+pub.1154207900,2023,3202,Clinical Sciences
+pub.1050432227,1983,32,Biomedical and Clinical Sciences
+pub.1050432227,1983,3209,Neurosciences
+pub.1050432227,1983,5202,Biological Psychology
+pub.1050432227,1983,52,Psychology
+pub.1110333218,2018,32,Biomedical and Clinical Sciences
+pub.1110333218,2018,3202,Clinical Sciences
+pub.1083275360,1998,32,Biomedical and Clinical Sciences
+pub.1083275360,1998,3207,Medical Microbiology
+pub.1083275360,1998,3202,Clinical Sciences
+pub.1002193476,2016,32,Biomedical and Clinical Sciences
+pub.1002193476,2016,3202,Clinical Sciences
+pub.1167902535,2024,30,"Agricultural, Veterinary and Food Sciences"
+pub.1167902535,2024,3005,Fisheries Sciences
+pub.1047421503,2015,32,Biomedical and Clinical Sciences
+pub.1047421503,2015,4206,Public Health
+pub.1047421503,2015,3207,Medical Microbiology
+pub.1047421503,2015,42,Health Sciences
+pub.1047421503,2015,3202,Clinical Sciences
+pub.1124682868,2020,4905,Statistics
+pub.1124682868,2020,49,Mathematical Sciences
+pub.1028190525,2004,3204,Immunology
+pub.1028190525,2004,32,Biomedical and Clinical Sciences
+pub.1028190525,2004,3207,Medical Microbiology
+pub.1206325141,2026,3006,Food Sciences
+pub.1206325141,2026,30,"Agricultural, Veterinary and Food Sciences"
+pub.1206325141,2026,40,Engineering
+pub.1206325141,2026,4004,Chemical Engineering
+pub.1008669428,2006,32,Biomedical and Clinical Sciences
+pub.1008669428,2006,4206,Public Health
+pub.1008669428,2006,3207,Medical Microbiology
+pub.1008669428,2006,42,Health Sciences
+pub.1008669428,2006,3202,Clinical Sciences
+pub.1059290292,2004,32,Biomedical and Clinical Sciences
+pub.1059290292,2004,3207,Medical Microbiology
+pub.1059290292,2004,3202,Clinical Sciences
+pub.1020945802,1995,32,Biomedical and Clinical Sciences
+pub.1020945802,1995,3207,Medical Microbiology
+pub.1020945802,1995,3215,Reproductive Medicine
+pub.1020945802,1995,3202,Clinical Sciences
+pub.1163330840,2023,4905,Statistics
+pub.1163330840,2023,49,Mathematical Sciences
+pub.1208793582,2026,32,Biomedical and Clinical Sciences
+pub.1208793582,2026,3202,Clinical Sciences
+pub.1164827009,2023,32,Biomedical and Clinical Sciences
+pub.1164827009,2023,3202,Clinical Sciences
+pub.1207411023,2026,3204,Immunology
+pub.1207411023,2026,32,Biomedical and Clinical Sciences
+pub.1077585624,2007,32,Biomedical and Clinical Sciences
+pub.1077585624,2007,3202,Clinical Sciences
+pub.1190466215,2025,31,Biological Sciences
+pub.1166358812,2023,3204,Immunology
+pub.1166358812,2023,32,Biomedical and Clinical Sciences
+pub.1166358812,2023,3211,Oncology and Carcinogenesis
+pub.1166358812,2023,3202,Clinical Sciences
+pub.1001913324,2015,32,Biomedical and Clinical Sciences
+pub.1001913324,2015,3207,Medical Microbiology
+pub.1001913324,2015,3202,Clinical Sciences
+pub.1092003773,2017,32,Biomedical and Clinical Sciences
+pub.1092003773,2017,3207,Medical Microbiology
+pub.1092003773,2017,31,Biological Sciences
+pub.1092003773,2017,3202,Clinical Sciences
+pub.1092003773,2017,3107,Microbiology
+pub.1190798098,2025,42,Health Sciences
+pub.1190798098,2025,32,Biomedical and Clinical Sciences
+pub.1190798098,2025,3202,Clinical Sciences
+pub.1110670892,2018,32,Biomedical and Clinical Sciences
+pub.1110670892,2018,3202,Clinical Sciences
+pub.1062712984,2008,3204,Immunology
+pub.1062712984,2008,32,Biomedical and Clinical Sciences
+pub.1062712984,2008,3207,Medical Microbiology
+pub.1002415623,2009,32,Biomedical and Clinical Sciences
+pub.1002415623,2009,3214,Pharmacology and Pharmaceutical Sciences
+pub.1002415623,2009,3207,Medical Microbiology
+pub.1053984412,1991,42,Health Sciences
+pub.1053984412,1991,3904,Specialist Studies In Education
+pub.1053984412,1991,4202,Epidemiology
+pub.1053984412,1991,39,Education
+pub.1008851220,2009,32,Biomedical and Clinical Sciences
+pub.1008851220,2009,3207,Medical Microbiology
+pub.1079331336,2016,3204,Immunology
+pub.1079331336,2016,32,Biomedical and Clinical Sciences
+pub.1079331336,2016,3207,Medical Microbiology
+pub.1079331336,2016,3202,Clinical Sciences
+pub.1113062760,2019,32,Biomedical and Clinical Sciences
+pub.1113062760,2019,3202,Clinical Sciences
+pub.1110209821,2018,32,Biomedical and Clinical Sciences
+pub.1110209821,2018,4206,Public Health
+pub.1110209821,2018,3213,Paediatrics
+pub.1110209821,2018,42,Health Sciences
+pub.1110209821,2018,3202,Clinical Sciences
+pub.1078876797,2013,32,Biomedical and Clinical Sciences
+pub.1078876797,2013,3207,Medical Microbiology
+pub.1078847513,2013,3215,Reproductive Medicine
+pub.1078847513,2013,3105,Genetics
+pub.1078847513,2013,32,Biomedical and Clinical Sciences
+pub.1078847513,2013,31,Biological Sciences
+pub.1081709839,1984,3204,Immunology
+pub.1081709839,1984,32,Biomedical and Clinical Sciences
+pub.1081709839,1984,3207,Medical Microbiology
+pub.1011551434,2002,3204,Immunology
+pub.1011551434,2002,32,Biomedical and Clinical Sciences
+pub.1011551434,2002,3207,Medical Microbiology
+pub.1032883024,2006,32,Biomedical and Clinical Sciences
+pub.1032883024,2006,3207,Medical Microbiology
+pub.1201895513,2026,42,Health Sciences
+pub.1201895513,2026,32,Biomedical and Clinical Sciences
+pub.1201895513,2026,4206,Public Health
+pub.1201895513,2026,3202,Clinical Sciences
+pub.1173502702,2024,4905,Statistics
+pub.1173502702,2024,32,Biomedical and Clinical Sciences
+pub.1173502702,2024,49,Mathematical Sciences
+pub.1137930433,2021,32,Biomedical and Clinical Sciences
+pub.1137930433,2021,3212,Ophthalmology and Optometry
+pub.1209628729,2026,32,Biomedical and Clinical Sciences
+pub.1209628729,2026,3202,Clinical Sciences
+pub.1078709192,2013,3206,Medical Biotechnology
+pub.1078709192,2013,32,Biomedical and Clinical Sciences
+pub.1020262805,2006,32,Biomedical and Clinical Sciences
+pub.1020262805,2006,3108,Plant Biology
+pub.1020262805,2006,31,Biological Sciences
+pub.1206420260,2026,3105,Genetics
+pub.1206420260,2026,3107,Microbiology
+pub.1206420260,2026,31,Biological Sciences
+pub.1019791796,2016,32,Biomedical and Clinical Sciences
+pub.1019791796,2016,3207,Medical Microbiology
+pub.1019791796,2016,3202,Clinical Sciences
+pub.1011004141,2003,3206,Medical Biotechnology
+pub.1011004141,2003,32,Biomedical and Clinical Sciences
+pub.1146768520,2022,32,Biomedical and Clinical Sciences
+pub.1146768520,2022,3203,Dentistry
+pub.1002744087,2005,3101,Biochemistry and Cell Biology
+pub.1002744087,2005,32,Biomedical and Clinical Sciences
+pub.1002744087,2005,31,Biological Sciences
+pub.1119360360,2014,4905,Statistics
+pub.1119360360,2014,49,Mathematical Sciences
+pub.1199413293,2026,3107,Microbiology
+pub.1199413293,2026,31,Biological Sciences
+pub.1142697805,2021,5203,Clinical and Health Psychology
+pub.1142697805,2021,52,Psychology
+pub.1142697805,2021,5202,Biological Psychology
+pub.1173737967,2024,4611,Machine Learning
+pub.1173737967,2024,46,Information and Computing Sciences
+pub.1031137603,2016,31,Biological Sciences
+pub.1031137603,2016,3103,Ecology
+pub.1197126762,2026,32,Biomedical and Clinical Sciences
+pub.1197126762,2026,3202,Clinical Sciences
+pub.1187085755,2025,3102,Bioinformatics and Computational Biology
+pub.1187085755,2025,31,Biological Sciences
+pub.1137836240,2021,32,Biomedical and Clinical Sciences
+pub.1137836240,2021,4206,Public Health
+pub.1137836240,2021,42,Health Sciences
+pub.1137836240,2021,4202,Epidemiology
+pub.1137836240,2021,3202,Clinical Sciences
+pub.1024005047,1993,32,Biomedical and Clinical Sciences
+pub.1024005047,1993,3215,Reproductive Medicine
+pub.1202781736,2026,46,Information and Computing Sciences
+pub.1202781736,2026,35,"Commerce, Management, Tourism and Services"
+pub.1202781736,2026,3304,Urban and Regional Planning
+pub.1202781736,2026,3509,"Transportation, Logistics and Supply Chains"
+pub.1202781736,2026,33,Built Environment and Design
+pub.1154729475,2023,4905,Statistics
+pub.1154729475,2023,4103,Environmental Biotechnology
+pub.1154729475,2023,41,Environmental Sciences
+pub.1154729475,2023,49,Mathematical Sciences
+pub.1132548135,2020,5203,Clinical and Health Psychology
+pub.1132548135,2020,52,Psychology
+pub.1182011919,2024,32,Biomedical and Clinical Sciences
+pub.1182011919,2024,3215,Reproductive Medicine
+pub.1208522264,2026,32,Biomedical and Clinical Sciences
+pub.1208522264,2026,3202,Clinical Sciences
+pub.1129567365,2020,31,Biological Sciences
+pub.1137865378,2021,30,"Agricultural, Veterinary and Food Sciences"
+pub.1137865378,2021,31,Biological Sciences
+pub.1205670245,2026,4905,Statistics
+pub.1205670245,2026,49,Mathematical Sciences
+pub.1064358024,2013,32,Biomedical and Clinical Sciences
+pub.1064358024,2013,3202,Clinical Sciences
+pub.1186147575,2025,42,Health Sciences
+pub.1186147575,2025,32,Biomedical and Clinical Sciences
+pub.1186147575,2025,4206,Public Health
+pub.1175797238,2024,4905,Statistics
+pub.1175797238,2024,49,Mathematical Sciences
+pub.1111650485,2019,4905,Statistics
+pub.1111650485,2019,49,Mathematical Sciences
+pub.1189913500,2025,4905,Statistics
+pub.1189913500,2025,49,Mathematical Sciences
+pub.1169938469,2025,3802,Econometrics
+pub.1169938469,2025,4905,Statistics
+pub.1169938469,2025,38,Economics
+pub.1169938469,2025,49,Mathematical Sciences
+pub.1064391575,2010,4905,Statistics
+pub.1064391575,2010,49,Mathematical Sciences
+pub.1182108653,2024,4905,Statistics
+pub.1182108653,2024,49,Mathematical Sciences
+pub.1204175981,2026,3204,Immunology
+pub.1204175981,2026,32,Biomedical and Clinical Sciences
+pub.1204175981,2026,46,Information and Computing Sciences
+pub.1149443941,2022,4905,Statistics
+pub.1149443941,2022,49,Mathematical Sciences
+pub.1083913062,2017,3802,Econometrics
+pub.1083913062,2017,4905,Statistics
+pub.1083913062,2017,38,Economics
+pub.1083913062,2017,49,Mathematical Sciences
+pub.1085114477,2016,3107,Microbiology
+pub.1085114477,2016,31,Biological Sciences
+pub.1151193881,2022,4905,Statistics
+pub.1151193881,2022,49,Mathematical Sciences
+pub.1112761277,2019,42,Health Sciences
+pub.1112761277,2019,4206,Public Health
+pub.1206169215,2026,4608,Human-Centred Computing
+pub.1206169215,2026,46,Information and Computing Sciences
+pub.1048272025,2015,31,Biological Sciences
+pub.1048272025,2015,3103,Ecology
+pub.1206860057,2026,4905,Statistics
+pub.1206860057,2026,49,Mathematical Sciences
+pub.1186628346,2025,37,Earth Sciences
+pub.1186628346,2025,3709,Physical Geography and Environmental Geoscience
+pub.1186628346,2025,3705,Geology
+pub.1194342065,2025,4905,Statistics
+pub.1194342065,2025,49,Mathematical Sciences
+pub.1173152199,2024,4905,Statistics
+pub.1173152199,2024,49,Mathematical Sciences
+pub.1208392580,2026,3102,Bioinformatics and Computational Biology
+pub.1208392580,2026,3105,Genetics
+pub.1208392580,2026,31,Biological Sciences
+pub.1048842691,2005,4905,Statistics
+pub.1048842691,2005,49,Mathematical Sciences
+pub.1013783980,2007,42,Health Sciences
+pub.1013783980,2007,32,Biomedical and Clinical Sciences
+pub.1013783980,2007,4201,Allied Health and Rehabilitation Science
+pub.1013783980,2007,3202,Clinical Sciences
+pub.1191325285,2025,4905,Statistics
+pub.1191325285,2025,49,Mathematical Sciences
+pub.1190869557,2025,3802,Econometrics
+pub.1190869557,2025,4905,Statistics
+pub.1190869557,2025,38,Economics
+pub.1190869557,2025,49,Mathematical Sciences
+pub.1170637812,2024,3802,Econometrics
+pub.1170637812,2024,4905,Statistics
+pub.1170637812,2024,38,Economics
+pub.1170637812,2024,49,Mathematical Sciences
+pub.1045563915,2008,4905,Statistics
+pub.1045563915,2008,49,Mathematical Sciences
+pub.1190011458,2025,4905,Statistics
+pub.1190011458,2025,49,Mathematical Sciences
+pub.1188987772,2025,4901,Applied Mathematics
+pub.1188987772,2025,49,Mathematical Sciences
+pub.1032218447,2017,4104,Environmental Management
+pub.1032218447,2017,41,Environmental Sciences
+pub.1110458786,1993,3802,Econometrics
+pub.1110458786,1993,4905,Statistics
+pub.1110458786,1993,38,Economics
+pub.1110458786,1993,49,Mathematical Sciences
+pub.1191782931,2025,4905,Statistics
+pub.1191782931,2025,49,Mathematical Sciences
+pub.1205198941,2026,3802,Econometrics
+pub.1205198941,2026,38,Economics
+pub.1205198941,2026,3801,Applied Economics
+pub.1058436321,2001,4905,Statistics
+pub.1058436321,2001,49,Mathematical Sciences
+pub.1194773534,2025,4610,Library and Information Studies
+pub.1194773534,2025,46,Information and Computing Sciences
+pub.1205735322,2026,42,Health Sciences
+pub.1205735322,2026,4206,Public Health
+pub.1205063838,2026,31,Biological Sciences
+pub.1205063838,2026,3103,Ecology
+pub.1053897321,2004,4905,Statistics
+pub.1053897321,2004,49,Mathematical Sciences
+pub.1206853094,2026,30,"Agricultural, Veterinary and Food Sciences"
+pub.1206853094,2026,3004,Crop and Pasture Production
+pub.1199591595,2026,3107,Microbiology
+pub.1199591595,2026,31,Biological Sciences
+pub.1103973775,2018,40,Engineering
+pub.1103973775,2018,49,Mathematical Sciences
+pub.1206505287,2026,49,Mathematical Sciences
+pub.1206505287,2026,4905,Statistics
+pub.1206505287,2026,4609,Information Systems
+pub.1206505287,2026,46,Information and Computing Sciences
+pub.1008818370,1999,3802,Econometrics
+pub.1008818370,1999,35,"Commerce, Management, Tourism and Services"
+pub.1008818370,1999,38,Economics
+pub.1008818370,1999,3502,"Banking, Finance and Investment"
+pub.1008818370,1999,3801,Applied Economics
+pub.1163181143,2023,4905,Statistics
+pub.1163181143,2023,49,Mathematical Sciences
+pub.1207043924,2026,4611,Machine Learning
+pub.1207043924,2026,40,Engineering
+pub.1207043924,2026,46,Information and Computing Sciences
+pub.1144501372,2022,31,Biological Sciences
+pub.1144501372,2022,3103,Ecology
+pub.1084528726,2017,3802,Econometrics
+pub.1084528726,2017,4905,Statistics
+pub.1084528726,2017,38,Economics
+pub.1084528726,2017,49,Mathematical Sciences
+pub.1190605098,2025,4905,Statistics
+pub.1190605098,2025,49,Mathematical Sciences
+pub.1203804831,2026,35,"Commerce, Management, Tourism and Services"
+pub.1203804831,2026,33,Built Environment and Design
+pub.1203804831,2026,3509,"Transportation, Logistics and Supply Chains"
+pub.1203804831,2026,3304,Urban and Regional Planning
+pub.1137281850,2021,37,Earth Sciences
+pub.1137281850,2021,3709,Physical Geography and Environmental Geoscience
+pub.1137281850,2021,3705,Geology
+pub.1207278138,2026,4903,Numerical and Computational Mathematics
+pub.1207278138,2026,4901,Applied Mathematics
+pub.1207278138,2026,49,Mathematical Sciences
+pub.1167790315,2024,4905,Statistics
+pub.1167790315,2024,49,Mathematical Sciences
+pub.1209315752,2026,4611,Machine Learning
+pub.1209315752,2026,46,Information and Computing Sciences
+pub.1190982963,2026,49,Mathematical Sciences
+pub.1190982963,2026,4905,Statistics
+pub.1190982963,2026,3802,Econometrics
+pub.1190982963,2026,35,"Commerce, Management, Tourism and Services"
+pub.1190982963,2026,38,Economics
+pub.1190982963,2026,3502,"Banking, Finance and Investment"
+pub.1190982963,2026,3801,Applied Economics
+pub.1124153723,2020,32,Biomedical and Clinical Sciences
+pub.1124153723,2020,3202,Clinical Sciences
+pub.1156695912,2024,4905,Statistics
+pub.1156695912,2024,35,"Commerce, Management, Tourism and Services"
+pub.1156695912,2024,49,Mathematical Sciences
+pub.1138511414,2021,42,Health Sciences
+pub.1138511414,2021,4206,Public Health
+pub.1138511414,2021,44,Human Society
+pub.1114353774,2019,31,Biological Sciences
+pub.1114353774,2019,3103,Ecology
+pub.1209610745,2026,4905,Statistics
+pub.1209610745,2026,49,Mathematical Sciences
+pub.1188767281,2025,32,Biomedical and Clinical Sciences
+pub.1188767281,2025,3211,Oncology and Carcinogenesis
+pub.1188767281,2025,31,Biological Sciences
+pub.1205766352,2026,4905,Statistics
+pub.1205766352,2026,49,Mathematical Sciences
+pub.1168495540,2024,41,Environmental Sciences
+pub.1204559469,2026,3802,Econometrics
+pub.1204559469,2026,38,Economics
+pub.1022426049,2015,3204,Immunology
+pub.1022426049,2015,32,Biomedical and Clinical Sciences
+pub.1022426049,2015,3207,Medical Microbiology
+pub.1204400997,2026,3509,"Transportation, Logistics and Supply Chains"
+pub.1204400997,2026,35,"Commerce, Management, Tourism and Services"
+pub.1204400997,2026,40,Engineering
+pub.1194689425,2025,33,Built Environment and Design
+pub.1194689425,2025,40,Engineering
+pub.1194689425,2025,3302,Building
+pub.1194689425,2025,4005,Civil Engineering
+pub.1090910153,2017,4106,Soil Sciences
+pub.1090910153,2017,41,Environmental Sciences
+pub.1053926725,1988,5205,Social and Personality Psychology
+pub.1053926725,1988,52,Psychology
+pub.1053926725,1988,5201,Applied and Developmental Psychology
+pub.1195644201,2025,32,Biomedical and Clinical Sciences
+pub.1195644201,2025,3202,Clinical Sciences
+pub.1173423128,2024,4905,Statistics
+pub.1173423128,2024,49,Mathematical Sciences
+pub.1209056095,2026,4301,Archaeology
+pub.1209056095,2026,43,"History, Heritage and Archaeology"
+pub.1209056095,2026,4303,Historical Studies
+pub.1208979893,2026,3204,Immunology
+pub.1208979893,2026,32,Biomedical and Clinical Sciences
+pub.1208979893,2026,3207,Medical Microbiology
+pub.1138508480,2021,37,Earth Sciences
+pub.1138508480,2021,31,Biological Sciences
+pub.1138508480,2021,3103,Ecology
+pub.1205899639,2026,3101,Biochemistry and Cell Biology
+pub.1205899639,2026,31,Biological Sciences
+pub.1205899639,2026,46,Information and Computing Sciences
+pub.1073754298,2016,3204,Immunology
+pub.1073754298,2016,32,Biomedical and Clinical Sciences
+pub.1073754298,2016,3207,Medical Microbiology
+pub.1057489417,1995,32,Biomedical and Clinical Sciences
+pub.1057489417,1995,3209,Neurosciences
+pub.1057489417,1995,3202,Clinical Sciences
+pub.1194299952,2025,4905,Statistics
+pub.1194299952,2025,49,Mathematical Sciences
+pub.1092877285,2001,32,Biomedical and Clinical Sciences
+pub.1092877285,2001,52,Psychology
+pub.1092877285,2001,5202,Biological Psychology
+pub.1038543874,2000,4905,Statistics
+pub.1038543874,2000,49,Mathematical Sciences
+pub.1199612645,2026,42,Health Sciences
+pub.1199612645,2026,4206,Public Health
+pub.1199612645,2026,44,Human Society
+pub.1175860923,2024,4011,Environmental Engineering
+pub.1175860923,2024,40,Engineering
+pub.1175860923,2024,4004,Chemical Engineering
+pub.1001748648,2000,4905,Statistics
+pub.1001748648,2000,49,Mathematical Sciences
+pub.1012553500,2015,47,"Language, Communication and Culture"
+pub.1012553500,2015,4704,Linguistics
+pub.1199526965,2026,4407,Policy and Administration
+pub.1199526965,2026,44,Human Society
+pub.1190563010,2025,33,Built Environment and Design
+pub.1190563010,2025,32,Biomedical and Clinical Sciences
+pub.1190563010,2025,3201,Cardiovascular Medicine and Haematology
+pub.1128820710,2020,32,Biomedical and Clinical Sciences
+pub.1128820710,2020,3202,Clinical Sciences
+pub.1200583223,2026,4013,Geomatic Engineering
+pub.1200583223,2026,3709,Physical Geography and Environmental Geoscience
+pub.1200583223,2026,40,Engineering
+pub.1200583223,2026,3704,Geoinformatics
+pub.1200583223,2026,37,Earth Sciences
+pub.1112855970,2019,40,Engineering
+pub.1058304287,1992,4905,Statistics
+pub.1058304287,1992,49,Mathematical Sciences
+pub.1207120894,2027,4407,Policy and Administration
+pub.1207120894,2027,44,Human Society
+pub.1012872696,1998,3903,Education Systems
+pub.1012872696,1998,39,Education
+pub.1012872696,1998,52,Psychology
+pub.1012872696,1998,5201,Applied and Developmental Psychology
+pub.1012872696,1998,3904,Specialist Studies In Education
+pub.1158668522,2023,32,Biomedical and Clinical Sciences
+pub.1158668522,2023,3202,Clinical Sciences
+pub.1044125512,2016,3701,Atmospheric Sciences
+pub.1044125512,2016,37,Earth Sciences
+pub.1044125512,2016,3708,Oceanography
+pub.1018770093,2004,31,Biological Sciences
+pub.1018770093,2004,3103,Ecology
+pub.1142380086,2021,32,Biomedical and Clinical Sciences
+pub.1142380086,2021,3202,Clinical Sciences
+pub.1188881522,2025,32,Biomedical and Clinical Sciences
+pub.1188881522,2025,3210,Nutrition and Dietetics
+pub.1200186132,2026,37,Earth Sciences
+pub.1200186132,2026,3709,Physical Geography and Environmental Geoscience
+pub.1200186132,2026,3705,Geology
+pub.1200186132,2026,3702,Climate Change Science
+pub.1025630653,1993,3904,Specialist Studies In Education
+pub.1025630653,1993,3903,Education Systems
+pub.1025630653,1993,39,Education
+pub.1036485160,2009,4905,Statistics
+pub.1036485160,2009,49,Mathematical Sciences
+pub.1018652911,2016,42,Health Sciences
+pub.1018652911,2016,4206,Public Health
+pub.1018652911,2016,4202,Epidemiology
+pub.1190908632,2025,32,Biomedical and Clinical Sciences
+pub.1190908632,2025,52,Psychology
+pub.1190908632,2025,5202,Biological Psychology
+pub.1092279549,1990,32,Biomedical and Clinical Sciences
+pub.1092279549,1990,3202,Clinical Sciences
+pub.1024136874,2017,4905,Statistics
+pub.1024136874,2017,49,Mathematical Sciences
+pub.1058306554,2017,4905,Statistics
+pub.1058306554,2017,49,Mathematical Sciences
+pub.1013020339,2012,3204,Immunology
+pub.1013020339,2012,32,Biomedical and Clinical Sciences
+pub.1013020339,2012,3207,Medical Microbiology
+pub.1201985238,2026,32,Biomedical and Clinical Sciences
+pub.1201985238,2026,3107,Microbiology
+pub.1201985238,2026,31,Biological Sciences
+pub.1150437963,2022,42,Health Sciences
+pub.1150437963,2022,32,Biomedical and Clinical Sciences
+pub.1150437963,2022,4206,Public Health
+pub.1150437963,2022,3202,Clinical Sciences
+pub.1122118926,2019,32,Biomedical and Clinical Sciences
+pub.1122118926,2019,3202,Clinical Sciences
+pub.1112545539,2019,3204,Immunology
+pub.1112545539,2019,32,Biomedical and Clinical Sciences
+pub.1112545539,2019,3207,Medical Microbiology
+pub.1112545539,2019,31,Biological Sciences
+pub.1204794798,2027,3802,Econometrics
+pub.1204794798,2027,38,Economics
+pub.1204794798,2027,49,Mathematical Sciences
+pub.1153565965,2022,32,Biomedical and Clinical Sciences
+pub.1153565965,2022,3212,Ophthalmology and Optometry
+pub.1153565965,2022,3202,Clinical Sciences
+pub.1053554129,2016,32,Biomedical and Clinical Sciences
+pub.1053554129,2016,3202,Clinical Sciences
+pub.1209733062,2026,4407,Policy and Administration
+pub.1209733062,2026,4206,Public Health
+pub.1209733062,2026,42,Health Sciences
+pub.1209733062,2026,4203,Health Services and Systems
+pub.1209733062,2026,44,Human Society
+pub.1149521275,2022,3204,Immunology
+pub.1149521275,2022,32,Biomedical and Clinical Sciences
+pub.1204967004,2026,44,Human Society
+pub.1204967004,2026,4403,Demography
+pub.1048298889,1987,31,Biological Sciences
+pub.1048298889,1987,3103,Ecology
+pub.1171701244,2024,32,Biomedical and Clinical Sciences
+pub.1171701244,2024,3207,Medical Microbiology
+pub.1195837580,2025,32,Biomedical and Clinical Sciences
+pub.1195837580,2025,3202,Clinical Sciences
+pub.1121591387,2019,32,Biomedical and Clinical Sciences
+pub.1121591387,2019,3202,Clinical Sciences
+pub.1042860010,2012,31,Biological Sciences
+pub.1042860010,2012,3103,Ecology
+pub.1164849259,2023,4207,Sports Science and Exercise
+pub.1164849259,2023,42,Health Sciences
+pub.1164849259,2023,32,Biomedical and Clinical Sciences
+pub.1164849259,2023,3209,Neurosciences
+pub.1174915152,2024,3204,Immunology
+pub.1174915152,2024,32,Biomedical and Clinical Sciences
+pub.1174915152,2024,3207,Medical Microbiology
+pub.1008107243,2000,4003,Biomedical Engineering
+pub.1008107243,2000,5105,Medical and Biological Physics
+pub.1008107243,2000,40,Engineering
+pub.1008107243,2000,51,Physical Sciences
+pub.1202212792,2026,3107,Microbiology
+pub.1202212792,2026,41,Environmental Sciences
+pub.1202212792,2026,31,Biological Sciences
+pub.1202212792,2026,3103,Ecology
+pub.1209923221,2026,32,Biomedical and Clinical Sciences
+pub.1209923221,2026,3202,Clinical Sciences
+pub.1052040214,1989,38,Economics
+pub.1052040214,1989,3801,Applied Economics
+pub.1138185662,2021,40,Engineering
+pub.1138185662,2021,4015,Maritime Engineering
+pub.1138185656,2021,42,Health Sciences
+pub.1138185656,2021,4206,Public Health
+pub.1138185656,2021,44,Human Society
+pub.1036359888,2014,32,Biomedical and Clinical Sciences
+pub.1036359888,2014,4206,Public Health
+pub.1036359888,2014,3207,Medical Microbiology
+pub.1036359888,2014,42,Health Sciences
+pub.1036359888,2014,3202,Clinical Sciences
+pub.1163389081,2021,42,Health Sciences
+pub.1163389081,2021,4206,Public Health
+pub.1163389081,2021,44,Human Society
+pub.1203299441,2026,4013,Geomatic Engineering
+pub.1203299441,2026,30,"Agricultural, Veterinary and Food Sciences"
+pub.1203299441,2026,40,Engineering
+pub.1181532675,2024,42,Health Sciences
+pub.1181532675,2024,32,Biomedical and Clinical Sciences
+pub.1181532675,2024,4206,Public Health
+pub.1181532675,2024,3210,Nutrition and Dietetics
+pub.1205429641,2026,47,"Language, Communication and Culture"
+pub.1205429641,2026,52,Psychology
+pub.1205429641,2026,4704,Linguistics
+pub.1174658820,2024,42,Health Sciences
+pub.1174658820,2024,32,Biomedical and Clinical Sciences
+pub.1174658820,2024,3202,Clinical Sciences
+pub.1208653659,2026,40,Engineering
+pub.1208653659,2026,4015,Maritime Engineering
+pub.1048723196,1988,4905,Statistics
+pub.1048723196,1988,49,Mathematical Sciences
+pub.1136792467,2021,4905,Statistics
+pub.1136792467,2021,49,Mathematical Sciences
+pub.1102352704,2012,35,"Commerce, Management, Tourism and Services"
+pub.1102352704,2012,3502,"Banking, Finance and Investment"
+pub.1102352704,2012,38,Economics
+pub.1102352704,2012,3801,Applied Economics
+pub.1044875457,2009,31,Biological Sciences
+pub.1044875457,2009,3103,Ecology
+pub.1200878291,2026,5205,Social and Personality Psychology
+pub.1200878291,2026,52,Psychology
+pub.1200878291,2026,5202,Biological Psychology
+pub.1200878291,2026,44,Human Society
+pub.1204031248,2026,3509,"Transportation, Logistics and Supply Chains"
+pub.1204031248,2026,35,"Commerce, Management, Tourism and Services"
+pub.1199686768,2026,35,"Commerce, Management, Tourism and Services"
+pub.1199686768,2026,3502,"Banking, Finance and Investment"
+pub.1199686768,2026,4611,Machine Learning
+pub.1199686768,2026,46,Information and Computing Sciences
+pub.1187678414,2025,3204,Immunology
+pub.1187678414,2025,32,Biomedical and Clinical Sciences
+pub.1208225188,2026,34,Chemical Sciences
+pub.1208225188,2026,3402,Inorganic Chemistry
+pub.1047742059,2015,4019,Resources Engineering and Extractive Metallurgy
+pub.1047742059,2015,40,Engineering
+pub.1047742059,2015,4005,Civil Engineering
+pub.1002755039,1986,31,Biological Sciences
+pub.1002755039,1986,3103,Ecology
+pub.1103926092,2018,3204,Immunology
+pub.1103926092,2018,32,Biomedical and Clinical Sciences
+pub.1140955973,2021,5203,Clinical and Health Psychology
+pub.1140955973,2021,32,Biomedical and Clinical Sciences
+pub.1140955973,2021,52,Psychology
+pub.1140955973,2021,5202,Biological Psychology
+pub.1092499740,2017,32,Biomedical and Clinical Sciences
+pub.1092499740,2017,3202,Clinical Sciences
+pub.1134895114,2021,32,Biomedical and Clinical Sciences
+pub.1134895114,2021,4206,Public Health
+pub.1134895114,2021,42,Health Sciences
+pub.1134895114,2021,4202,Epidemiology
+pub.1134895114,2021,3202,Clinical Sciences
+pub.1143740036,2021,32,Biomedical and Clinical Sciences
+pub.1143740036,2021,3202,Clinical Sciences
+pub.1095633912,2014,4611,Machine Learning
+pub.1095633912,2014,4603,Computer Vision and Multimedia Computation
+pub.1095633912,2014,4608,Human-Centred Computing
+pub.1095633912,2014,46,Information and Computing Sciences
+pub.1133288311,2020,3204,Immunology
+pub.1133288311,2020,32,Biomedical and Clinical Sciences
+pub.1126256737,2019,32,Biomedical and Clinical Sciences
+pub.1126256737,2019,3202,Clinical Sciences
+pub.1209318299,2026,32,Biomedical and Clinical Sciences
+pub.1209318299,2026,3212,Ophthalmology and Optometry
+pub.1209318299,2026,31,Biological Sciences
+pub.1193462095,2025,32,Biomedical and Clinical Sciences
+pub.1193462095,2025,3202,Clinical Sciences
+pub.1136379551,2021,4101,Climate Change Impacts and Adaptation
+pub.1136379551,2021,38,Economics
+pub.1136379551,2021,41,Environmental Sciences
+pub.1184386150,2025,40,Engineering
+pub.1184386150,2025,4004,Chemical Engineering
+pub.1208177254,2026,32,Biomedical and Clinical Sciences
+pub.1208177254,2026,3202,Clinical Sciences
+pub.1117455534,2019,32,Biomedical and Clinical Sciences
+pub.1117455534,2019,3202,Clinical Sciences
+pub.1208496511,2026,3204,Immunology
+pub.1208496511,2026,32,Biomedical and Clinical Sciences
+pub.1208496511,2026,3207,Medical Microbiology
+pub.1208496511,2026,3202,Clinical Sciences
+pub.1206940934,2026,32,Biomedical and Clinical Sciences
+pub.1206940934,2026,3202,Clinical Sciences
+pub.1194831340,2024,32,Biomedical and Clinical Sciences
+pub.1194831340,2024,3202,Clinical Sciences
+pub.1143217768,2021,32,Biomedical and Clinical Sciences
+pub.1143217768,2021,3202,Clinical Sciences
+pub.1092107136,2017,3101,Biochemistry and Cell Biology
+pub.1092107136,2017,32,Biomedical and Clinical Sciences
+pub.1092107136,2017,31,Biological Sciences
+pub.1191795264,2025,32,Biomedical and Clinical Sciences
+pub.1191795264,2025,3202,Clinical Sciences
+pub.1137153860,2021,52,Psychology
+pub.1137153860,2021,5202,Biological Psychology
+pub.1137153860,2021,31,Biological Sciences
+pub.1207995413,2027,46,Information and Computing Sciences
+pub.1207995413,2027,5107,Particle and High Energy Physics
+pub.1207995413,2027,4601,Applied Computing
+pub.1207995413,2027,4902,Mathematical Physics
+pub.1207995413,2027,51,Physical Sciences
+pub.1207995413,2027,49,Mathematical Sciences
+pub.1170049257,2024,32,Biomedical and Clinical Sciences
+pub.1170049257,2024,3211,Oncology and Carcinogenesis
+pub.1170049257,2024,3202,Clinical Sciences
+pub.1039174602,2011,4005,Civil Engineering
+pub.1039174602,2011,35,"Commerce, Management, Tourism and Services"
+pub.1039174602,2011,40,Engineering
+pub.1039174602,2011,3304,Urban and Regional Planning
+pub.1039174602,2011,3509,"Transportation, Logistics and Supply Chains"
+pub.1039174602,2011,33,Built Environment and Design
+pub.1025047277,2012,32,Biomedical and Clinical Sciences
+pub.1025047277,2012,3207,Medical Microbiology
+pub.1195802397,2025,3204,Immunology
+pub.1195802397,2025,32,Biomedical and Clinical Sciences
+pub.1195802397,2025,3201,Cardiovascular Medicine and Haematology
+pub.1132511621,2004,4601,Applied Computing
+pub.1132511621,2004,37,Earth Sciences
+pub.1132511621,2004,3705,Geology
+pub.1132511621,2004,46,Information and Computing Sciences
+pub.1037030273,2005,32,Biomedical and Clinical Sciences
+pub.1037030273,2005,3202,Clinical Sciences
+pub.1053397143,2005,32,Biomedical and Clinical Sciences
+pub.1053397143,2005,3202,Clinical Sciences
+pub.1036003893,2006,32,Biomedical and Clinical Sciences
+pub.1036003893,2006,3209,Neurosciences
+pub.1013370252,2008,32,Biomedical and Clinical Sciences
+pub.1013370252,2008,3209,Neurosciences
+pub.1013370252,2008,3202,Clinical Sciences
+pub.1046261487,2008,32,Biomedical and Clinical Sciences
+pub.1046261487,2008,3214,Pharmacology and Pharmaceutical Sciences
+pub.1036385371,2008,32,Biomedical and Clinical Sciences
+pub.1036385371,2008,3202,Clinical Sciences
+pub.1193312615,2025,32,Biomedical and Clinical Sciences
+pub.1193312615,2025,3202,Clinical Sciences
+pub.1039582040,2007,32,Biomedical and Clinical Sciences
+pub.1039582040,2007,3202,Clinical Sciences
+pub.1029613720,2006,32,Biomedical and Clinical Sciences
+pub.1029613720,2006,3202,Clinical Sciences
+pub.1018487927,2006,32,Biomedical and Clinical Sciences
+pub.1018487927,2006,3211,Oncology and Carcinogenesis
+pub.1057448912,2005,32,Biomedical and Clinical Sciences
+pub.1057448912,2005,3202,Clinical Sciences
+pub.1023774161,2007,32,Biomedical and Clinical Sciences
+pub.1023774161,2007,3209,Neurosciences
+pub.1023774161,2007,3202,Clinical Sciences
+pub.1047811364,2007,32,Biomedical and Clinical Sciences
+pub.1047811364,2007,3209,Neurosciences
+pub.1047811364,2007,3202,Clinical Sciences
