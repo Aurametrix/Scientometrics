@@ -210,7 +210,16 @@ Table 4. Both cases grow and redistribute, but their ordinary diversity changes 
 *Aitchison geometry annual matches for five leading fields, 2010–2025 (2025 shown descriptively).*
 
 ![Aitchison geometry interdisciplinary adoption according to Dimensions.AI](figures/01_aitint.png)
-*Blue: Broad disciplines, Green: Specialized disciplines*
+
+*The number of: <span style="color:#3498DB">■</span> Broad disciplines
+<span style="color:#228B22">■</span> Specialized disciplines</span>*
+
+*Interdisciplinary adoption of Aitchison geometry according to Dimensions.AI. Blue: broad disciplines; green: specialized disciplines. The distribution is right-skewed, indicating concentrated adoption alongside a wider range of specialized applications.*
+
+Annual data: [`AIT_annual_trends.csv`](data/AIT_annual_trends.csv).
+
+
+
 
 
 ![Aitchison geometry disciplinary shares for six leading fields.](figures/07_aitchison_shares.png)

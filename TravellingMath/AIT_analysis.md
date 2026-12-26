@@ -50,7 +50,9 @@ Count distinct ANZSRC 2020 two-digit (broad) and four-digit (specialized) field 
 
 ![Figure 1. Growth in interdisciplinary adoption.](figures/01_aitint.png)
 
-*Figure 1. Growth in interdisciplinary adoption.*
+*Figure 1. Growth in interdisciplinary adoption.
+<span style="color:#3498DB">■</span> Broad disciplines
+<span style="color:#228B22">■</span> Specialized disciplines*
 
 ![Figure 2. Growth in publication volume.](figures/02_aitvol.png)
 
